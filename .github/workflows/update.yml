@@ -1,0 +1,48 @@
+name: 更新频道与节目单
+
+# 每 6 小时自动运行一次（北京时间 08/14/20/02），也可在 Actions 页面手动点 Run workflow
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+# 防止两次运行交叠
+concurrency:
+  group: update-iptv
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 生成 channels.m3u 和 epg.xml
+        env:
+          # 自动拼成你自己的 Pages 地址，不用手动改
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
+        run: |
+          REPO_NAME="${REPO#*/}"
+          python3 generate.py --epg-url "https://${OWNER}.github.io/${REPO_NAME}/epg.xml" --min-channels 20
+
+      - name: 有变化才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels.m3u epg.xml
+          if git diff --staged --quiet; then
+            echo "没有实质变化，跳过提交"
+          else
+            git commit -m "update: channels + epg ($(date -u +%Y-%m-%d\ %H:%M\ UTC))"
+            git push
+          fi
