@@ -47,6 +47,7 @@ jobs:
             echo "没有实质变化，跳过提交"
           else
             git commit -m "update: channels + epg"
+            git pull --rebase origin main
             git push
           fi
 
