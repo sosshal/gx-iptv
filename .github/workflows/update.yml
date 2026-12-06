@@ -50,18 +50,20 @@ jobs:
             git push
           fi
 
-      # 播放器直接订阅 Releases 附件，地址固定不变：
+      # 播放器订阅固定地址（latest 会自动指向新 tag）：
       # https://github.com/<owner>/<repo>/releases/latest/download/channels.m3u
       # https://github.com/<owner>/<repo>/releases/latest/download/epg.xml
+      # 每次换 tag 是为了绕开 GitHub 附件 CDN 缓存，保证订阅端立刻拿到新文件。
       - name: 发布两个文件到 Releases
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          TAG="iptv-latest"
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" channels.m3u epg.xml --clobber
-          else
-            gh release create "$TAG" channels.m3u epg.xml \
-              --title "最新频道与节目单" \
-              --notes "每次工作流运行自动更新。频道源 channels.m3u，节目源 epg.xml。"
-          fi
+          TAG="iptv-$(date -u +%Y%m%d%H%M%S)"
+          gh release create "$TAG" channels.m3u epg.xml \
+            --title "最新频道与节目单" \
+            --notes "每次工作流运行自动更新。频道源 channels.m3u，节目源 epg.xml。"
+          for old in $(gh release list --limit 100 --json tagName --jq '.[].tagName'); do
+            if [ "$old" != "$TAG" ]; then
+              gh release delete "$old" --yes
+            fi
+          done
