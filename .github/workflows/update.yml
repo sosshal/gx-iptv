@@ -33,10 +33,9 @@ jobs:
 
       - name: 生成 channels.m3u 和 epg.xml
         env:
-          OWNER: ${{ github.repository_owner }}
           REPO: ${{ github.repository }}
         run: |
-          python3 generate.py --epg-url "https://github.com/${OWNER}/${REPO}/releases/latest/download/epg.xml" --min-channels 20
+          python3 generate.py --epg-url "https://github.com/${REPO}/releases/latest/download/epg.xml" --min-channels 20
 
       - name: 有变化才提交
         run: |
