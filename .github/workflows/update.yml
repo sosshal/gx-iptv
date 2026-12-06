@@ -36,8 +36,7 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           REPO: ${{ github.repository }}
         run: |
-          REPO_NAME="${REPO#*/}"
-          python3 generate.py --epg-url "https://${OWNER}.github.io/${REPO_NAME}/epg.xml" --min-channels 20
+          python3 generate.py --epg-url "https://github.com/${OWNER}/${REPO}/releases/latest/download/epg.xml" --min-channels 20
 
       - name: 有变化才提交
         run: |
@@ -49,4 +48,20 @@ jobs:
           else
             git commit -m "update: channels + epg"
             git push
+          fi
+
+      # 播放器直接订阅 Releases 附件，地址固定不变：
+      # https://github.com/<owner>/<repo>/releases/latest/download/channels.m3u
+      # https://github.com/<owner>/<repo>/releases/latest/download/epg.xml
+      - name: 发布两个文件到 Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="iptv-latest"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" channels.m3u epg.xml --clobber
+          else
+            gh release create "$TAG" channels.m3u epg.xml \
+              --title "最新频道与节目单" \
+              --notes "每次工作流运行自动更新。频道源 channels.m3u，节目源 epg.xml。"
           fi
