@@ -1,7 +1,12 @@
 name: 更新频道与节目单
 
-# 每 6 小时自动运行一次（北京时间 08/14/20/02），也可在 Actions 页面手动点 Run workflow
+# 每 6 小时自动运行（北京时间 08/14/20/02）；首次上传脚本后自动运行一次；也可手动触发
 on:
+  push:
+    branches: [main]
+    paths:
+      - generate.py
+      - .github/workflows/update.yml
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
@@ -28,7 +33,6 @@ jobs:
 
       - name: 生成 channels.m3u 和 epg.xml
         env:
-          # 自动拼成你自己的 Pages 地址，不用手动改
           OWNER: ${{ github.repository_owner }}
           REPO: ${{ github.repository }}
         run: |
@@ -43,6 +47,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "没有实质变化，跳过提交"
           else
-            git commit -m "update: channels + epg ($(date -u +%Y-%m-%d\ %H:%M\ UTC))"
+            git commit -m "update: channels + epg"
             git push
           fi
