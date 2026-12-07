@@ -8,18 +8,27 @@
 
 ---
 
-## 一、订阅地址（就这两个）
+## 一、订阅地址（三种线路，任选）
 
-把 `sosshal` 换成你自己的用户名即可：
+把 `sosshal` 换成你自己的用户名即可。GitHub 在国内有时不稳定，所以同时提供三种线路：
 
 ```
-频道订阅地址：https://github.com/sosshal/gx-iptv/releases/latest/download/channels.m3u
-节目订阅地址：https://github.com/sosshal/gx-iptv/releases/latest/download/epg.xml
+1. raw 直链（推荐先试）
+频道：https://raw.githubusercontent.com/sosshal/gx-iptv/main/channels.m3u
+节目：https://raw.githubusercontent.com/sosshal/gx-iptv/main/epg.xml
+
+2. Releases 附件
+频道：https://github.com/sosshal/gx-iptv/releases/latest/download/channels.m3u
+节目：https://github.com/sosshal/gx-iptv/releases/latest/download/epg.xml
+
+3. 代理（raw 被墙时用）
+频道：https://gh-proxy.com/https://raw.githubusercontent.com/sosshal/gx-iptv/main/channels.m3u
+节目：https://gh-proxy.com/https://raw.githubusercontent.com/sosshal/gx-iptv/main/epg.xml
 ```
 
-这两个地址固定不变，每次工作流跑完会自动换成新文件。播放器、酷9、电脑版工具都填这两个。
+三个地址内容一样，每次工作流跑完都会更新。做好的酷9 APK 里已经内置了这三条线路，在「列表配置 / 列表订阅」里可以切换。
 
-> 如果你另外开启了 GitHub Pages，也可以用 `https://sosshal.github.io/gx-iptv/channels.m3u` 和 `.../epg.xml`，但不是必须的。
+> 注意：GitHub 的 CDN 偶尔会缓存几分钟旧内容，如果刚更新后看到旧数据，等一会儿或换另一条线路即可。
 
 ---
 
@@ -46,17 +55,16 @@
 ## 四、自动更新怎么工作的
 
 - 每 6 小时（北京时间 08/14/20/02）自动运行，也可在 Actions 页面手动点 **Run workflow**。
-- 每次运行：抓取 → 生成 → 有变化才提交到仓库 → **把 `channels.m3u`、`epg.xml` 上传为 Releases 附件**（固定 tag `iptv-latest`，重复运行会覆盖旧附件）。
+- 每次运行：抓取 → 生成 → 有变化才提交到仓库 → **把 `channels.m3u`、`epg.xml` 上传为 Releases 附件**（每次用新 tag，避免 CDN 缓存）。
 - 安全阈值：有效频道少于 20 个拒绝覆盖；节目抓取失败保留上一次的 `epg.xml`。
 - 免费仓库连续 60 天没有任何提交，GitHub 会暂停定时任务；手动跑一次或改点东西就会恢复。
 
 ## 五、在播放器里用
 
-- 播放列表 / 频道源填：`https://github.com/sosshal/gx-iptv/releases/latest/download/channels.m3u`
-- 电子节目单（EPG / XMLTV）填：`https://github.com/sosshal/gx-iptv/releases/latest/download/epg.xml`
+- 播放列表 / 频道源、电子节目单（EPG / XMLTV）按第一节三条线路任选一条填写。
 - 播放仍需在广西移动网络内（运营商内网 CDN 限制）。
 
-电脑版工具同样支持订阅模式：设置里把频道 API、EPG 接口、写进 M3U 的 EPG 地址都改成上面两个 Releases 地址即可。
+电脑版工具同样支持订阅模式：设置里把频道 API、EPG 接口、写进 M3U 的 EPG 地址都改成第一节中的地址即可。
 
 ## 声明
 
