@@ -9,7 +9,7 @@ on:
 
 concurrency:
   group: iptv-epg
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -27,6 +27,7 @@ jobs:
           python-version: '3.12'
 
       - name: 只刷新 epg.xml
+        timeout-minutes: 6
         run: python3 generate_epg.py
 
       - name: 有变化才提交
