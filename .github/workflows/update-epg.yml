@@ -1,0 +1,56 @@
+name: 刷新节目单（每30分钟）
+
+# 官方接口只提供“当前正在播出”的节目，所以每 30 分钟刷一次 epg.xml。
+# 避开整点，防止和每天 00:00 的频道更新任务撞车。
+on:
+  schedule:
+    - cron: '1,31 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: iptv-epg
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 只刷新 epg.xml
+        run: python3 generate_epg.py
+
+      - name: 有变化才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.xml
+          if git diff --staged --quiet; then
+            echo "节目单没有实质变化，跳过提交"
+          else
+            git commit -m "update: epg.xml"
+            git pull --rebase origin main
+            git push
+          fi
+
+      # 同步更新 Releases 里的 epg.xml 附件，地址不变。
+      # 30 分钟远大于 GitHub CDN 缓存时间，--clobber 即可。
+      - name: 更新 Releases 附件
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG=$(gh release list --limit 1 --json tagName --jq '.[0].tagName')
+          if [ -n "$TAG" ]; then
+            gh release upload "$TAG" epg.xml --clobber
+          else
+            echo "还没有 Release，等频道更新任务创建"
+          fi
