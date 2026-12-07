@@ -1,6 +1,7 @@
 name: 更新频道与节目单
 
-# 每 6 小时自动运行（北京时间 08/14/20/02）；首次上传脚本后自动运行一次；也可手动触发
+# 频道源每 24 小时更新一次（北京时间 08:00）；也可手动触发。
+# 节目单由 update-epg.yml 每 30 分钟单独刷新。
 on:
   push:
     branches: [main]
@@ -8,7 +9,7 @@ on:
       - generate.py
       - .github/workflows/update.yml
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 0 * * *'
   workflow_dispatch:
 
 # 防止两次运行交叠
