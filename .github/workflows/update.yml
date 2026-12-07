@@ -35,7 +35,7 @@ jobs:
         env:
           REPO: ${{ github.repository }}
         run: |
-          python3 generate.py --epg-url "https://github.com/${REPO}/releases/latest/download/epg.xml" --min-channels 20
+          python3 generate.py --epg-url "https://raw.githubusercontent.com/${REPO}/main/epg.xml" --min-channels 20
 
       - name: 有变化才提交
         run: |
