@@ -38,6 +38,8 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           python3 generate.py --epg-url "https://raw.githubusercontent.com/${REPO}/main/epg.xml" --min-channels 20
+          # 分类名称统一简化为：央视 / 卫视 / 本地 / 特色
+          sed -i 's/卫视（含中国港澳台）/卫视/g; s/广西本地/本地/g; s/特色频道（其他台）/特色/g' channels.m3u
 
       - name: 有变化才提交
         run: |
