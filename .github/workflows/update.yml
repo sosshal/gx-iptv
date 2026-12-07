@@ -12,10 +12,10 @@ on:
     - cron: '0 0 * * *'
   workflow_dispatch:
 
-# 防止两次运行交叠
+# 防止两次运行交叠；新运行会取消卡住的旧运行
 concurrency:
   group: update-iptv
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -33,6 +33,7 @@ jobs:
           python-version: '3.12'
 
       - name: 生成 channels.m3u 和 epg.xml
+        timeout-minutes: 6
         env:
           REPO: ${{ github.repository }}
         run: |
