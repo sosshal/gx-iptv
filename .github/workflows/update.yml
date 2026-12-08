@@ -1,12 +1,14 @@
 name: 更新频道与节目单
 
 # 频道源每 24 小时更新一次（北京时间 08:00）；也可手动触发。
-# 节目单由 update-epg.yml 每 30 分钟单独刷新。
+# 节目单由 update-epg.yml 每 10 分钟单独刷新。
 on:
   push:
     branches: [main]
     paths:
       - generate.py
+      - generate_epg.py
+      - epg_merge.py
       - .github/workflows/update.yml
   schedule:
     - cron: '0 0 * * *'
@@ -36,8 +38,10 @@ jobs:
         timeout-minutes: 6
         env:
           REPO: ${{ github.repository }}
+          TELECOM_EPG_URL: ${{ vars.TELECOM_EPG_URL }}
         run: |
-          python3 generate.py --epg-url "https://raw.githubusercontent.com/${REPO}/main/epg.xml" --min-channels 20
+          # 频道任务只写 channels.m3u；epg.xml 统一由 generate_epg.py 多源合并生成
+          python3 generate.py --skip-epg --epg-url "https://raw.githubusercontent.com/${REPO}/main/epg.xml" --min-channels 20
           # 分类名称统一简化为：央视 / 卫视 / 本地 / 特色
           sed -i 's/卫视（含中国港澳台）/卫视/g; s/广西本地/本地/g; s/特色频道（其他台）/特色/g' channels.m3u
 
