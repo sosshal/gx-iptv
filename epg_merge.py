@@ -51,7 +51,9 @@ def alias_key(name):
             break
         s = t
     s = re.sub(r"^(中国教育[0-9一二三四五六]+)套$", r"\1台", s)
-    return re.sub(r"[\s\-_—]+", "", s).casefold()
+    # 部分源的凤凰频道名带「台」后缀（凤凰中文台 vs 凤凰中文）
+    s = re.sub(r"^(凤凰[\u4e00-\u9fa5]{2,6})台$", r"\1", s)
+    return re.sub(r"[\s\-_—（）()]+", "", s).casefold()
 
 
 def parse_time(value):
