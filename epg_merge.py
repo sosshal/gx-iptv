@@ -167,57 +167,49 @@ class XMLTVSource:
         return []
 
 
-def _clip_around(items, cut_start, cut_end):
-    """把外部节目在官方当前节目时段上剪开，避免时间重叠。"""
-    out = []
-    for p in items:
-        if p["e"] <= cut_start or p["s"] >= cut_end:
-            out.append(p)
-            continue
-        if p["s"] < cut_start:
-            q = dict(p)
-            q["e"] = cut_start
-            out.append(q)
-        if p["e"] > cut_end:
-            q = dict(p)
-            q["s"] = cut_end
-            out.append(q)
-    return out
-
-
 def merge_day(recs, official, sources, day_start, day_end):
-    """按频道合并节目。
+    """按频道逐级择优取节目源。
+
+    优先级（按频道，不按节目混合）：
+      1) sources[0] = 112114：有当天节目就整频道采用
+      2) sources[1] = epg.pw：112114 没有该频道才用
+      3) 移动官方当前节目：以上都没有时用
+      4) 占位：全都没有
 
     official: {tvg_id: {"s":datetime,"e":datetime,"t":...,"d":...,"img":...}}
-    sources: XMLTVSource 列表，按优先级排列
+    sources: XMLTVSource 列表，按优先级排列（112114, epg.pw, ...）
     """
     result = {}
-    stats = {"external": 0, "official_only": 0, "empty": 0}
+    stats = {"external": 0, "official_only": 0, "empty": 0, "by_source": {}}
     for rec in recs:
         tid = rec.get("tvg_id", "")
         if not tid or tid in result:
             continue
         off = official.get(tid)
-        external = []
+
+        # 逐级查找：命中第一个有当天节目的源即整频道采用
+        items = []
+        used = ""
         for src in sources:
             found = src.programs_for(rec)
             if found:
-                external = [dict(p) for p in found if p["s"] < day_end and p["e"] > day_start]
-                break
+                items = [dict(p) for p in found if p["s"] < day_end and p["e"] > day_start]
+                if items:
+                    used = src.label
+                    break
+                items = []
 
-        if external and off:
-            items = _clip_around(external, off["s"], off["e"]) + [off]
+        if items:
             stats["external"] += 1
-        elif external:
-            items = external
-            stats["external"] += 1
+            stats["by_source"][used] = stats["by_source"].get(used, 0) + 1
         elif off:
+            # 外部源都没有该频道：仅用移动官方当前节目
             items = [off]
             stats["official_only"] += 1
         else:
             items = [{
                 "s": day_start, "e": day_end, "t": "暂无节目信息",
-                "d": "移动官方、112114 及已配置的备用源均未提供该频道当天节目",
+                "d": "112114、epg.pw 及移动官方均未提供该频道当天节目",
                 "img": "", "source": "placeholder",
             }]
             stats["empty"] += 1
@@ -239,16 +231,17 @@ E112114_URLS = (
     "https://epg.112114.xyz/pp.xml",
     "https://raw.githubusercontent.com/sparkssssssssss/epg/main/pp.xml.gz",
 )
-# 广西电信原接口位于 IPTV 内网且需机顶盒认证，GitHub Actions 无法直接访问。
-# 若有可公开访问的 XMLTV 镜像，用环境变量 TELECOM_EPG_URL 指定（多个用逗号分隔）。
-TELECOM_EPG_URLS = tuple(
-    u.strip() for u in os.environ.get("TELECOM_EPG_URL", "").split(",") if u.strip()
+E12114_FALLBACK = "https://epg.pw/xmltv/epg_CN.xml.gz"
+EPGPW_URLS = (
+    "https://epg.pw/xmltv/epg_CN.xml.gz",
+    "https://epg.pw/xmltv/epg_CN.xml",
 )
 
 
 def load_external_sources(day_start, day_end):
-    """加载 112114 与可选电信源。任一源失败只记录警告，不影响官方当前节目。"""
+    """按优先级加载外部源：112114 → epg.pw。任一源失败只记录警告。"""
     sources = []
+
     root = fetch_xml(E112114_URLS)
     if root is not None:
         src = XMLTVSource(root, day_start, day_end, "112114")
@@ -257,15 +250,30 @@ def load_external_sources(day_start, day_end):
             log.info("112114 当天节目已加载：%d 个频道", len(src.programs))
         else:
             log.warning("112114 XMLTV 中没有当天节目")
-    if TELECOM_EPG_URLS:
-        root = fetch_xml(TELECOM_EPG_URLS)
+    else:
+        # 112114 完全不可用时，用 epg.pw 顶替第一级（仍按频道择优）
+        log.warning("112114 不可用，第一级改用 epg.pw")
+
+    # 第二级：epg.pw（覆盖央视卫视与地方台，频道 id 为数字，靠 display-name 匹配）
+    # 若 112114 已失败用 epg.pw 顶了第一级，这里仍加载一次，merge_day 会按列表顺序取
+    root = fetch_xml(EPGPW_URLS)
+    if root is not None:
+        src = XMLTVSource(root, day_start, day_end, "epg.pw")
+        if src.programs:
+            sources.append(src)
+            log.info("epg.pw 当天节目已加载：%d 个频道", len(src.programs))
+        else:
+            log.warning("epg.pw XMLTV 中没有当天节目")
+
+    # 可选第三级：自定义源（如电信镜像），通过 TELECOM_EPG_URL 指定
+    extra = tuple(u.strip() for u in os.environ.get("TELECOM_EPG_URL", "").split(",") if u.strip())
+    if extra:
+        root = fetch_xml(extra)
         if root is not None:
-            src = XMLTVSource(root, day_start, day_end, "广西电信")
+            src = XMLTVSource(root, day_start, day_end, "备用源")
             if src.programs:
                 sources.append(src)
-                log.info("广西电信备用源已加载：%d 个频道", len(src.programs))
-            else:
-                log.warning("广西电信备用源中没有当天节目")
+                log.info("备用源已加载：%d 个频道", len(src.programs))
     return sources
 
 
@@ -308,7 +316,7 @@ def build_merged_xml(g, recs, programs, raw, sources):
 
     tv = ET.Element("tv", {
         "generator": "gx-iptv-github",
-        "source": "广西移动官方 EPG API（当前节目） + 112114 / 备用源（当天节目）",
+        "source": "112114（优先） > epg.pw（兜底） > 广西移动官方（当前节目）",
     })
     seen = set()
     for r in recs:
@@ -337,6 +345,6 @@ def build_merged_xml(g, recs, programs, raw, sources):
 
     if hasattr(ET, "indent"):
         ET.indent(tv, space="  ")
-    log.info("EPG 合并：外部源 %d 频道，仅官方 %d 频道，无节目 %d 频道",
-             stats["external"], stats["official_only"], stats["empty"])
+    log.info("EPG 合并：外部源 %d 频道（%s），仅官方 %d 频道，无节目 %d 频道",
+             stats["external"], stats["by_source"], stats["official_only"], stats["empty"])
     return ET.tostring(tv, encoding="UTF-8", xml_declaration=True).decode("utf-8"), hit, len(merged)
