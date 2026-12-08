@@ -2,9 +2,12 @@
 # -*- coding: utf-8 -*-
 """外部 XMLTV EPG 源解析与多源合并。
 
-优先级：广西移动官方「当前节目」 > 112114「当天节目」 > 可选广西电信源。
-移动官方节目作为当前时段的权威数据，会覆盖外部源同一时段的节目。
-可选广西电信源默认关闭：环境变量 TELECOM_EPG_URL 设置后才启用。
+按频道逐级择优（不是按节目混合）：
+  1) 112114：有当天节目就整频道采用
+  2) 电视猫（老张 EPG 51zmt 镜像，与 liliu.serv00.net/epg 同源）：112114 没有才用
+  3) 广西移动官方「当前节目」：以上都没有时用
+  4) 占位：全都没有
+可选自定义源（如广西电信镜像）通过环境变量 TELECOM_EPG_URL 追加。
 """
 import gzip
 import logging
@@ -172,12 +175,12 @@ def merge_day(recs, official, sources, day_start, day_end):
 
     优先级（按频道，不按节目混合）：
       1) sources[0] = 112114：有当天节目就整频道采用
-      2) sources[1] = epg.pw：112114 没有该频道才用
+      2) sources[1] = 电视猫（老张 EPG 51zmt 镜像）：112114 没有该频道才用
       3) 移动官方当前节目：以上都没有时用
       4) 占位：全都没有
 
     official: {tvg_id: {"s":datetime,"e":datetime,"t":...,"d":...,"img":...}}
-    sources: XMLTVSource 列表，按优先级排列（112114, epg.pw, ...）
+    sources: XMLTVSource 列表，按优先级排列（112114, 电视猫, ...）
     """
     result = {}
     stats = {"external": 0, "official_only": 0, "empty": 0, "by_source": {}}
@@ -209,7 +212,7 @@ def merge_day(recs, official, sources, day_start, day_end):
         else:
             items = [{
                 "s": day_start, "e": day_end, "t": "暂无节目信息",
-                "d": "112114、epg.pw 及移动官方均未提供该频道当天节目",
+                "d": "112114、电视猫及移动官方均未提供该频道当天节目",
                 "img": "", "source": "placeholder",
             }]
             stats["empty"] += 1
@@ -231,15 +234,17 @@ E112114_URLS = (
     "https://epg.112114.xyz/pp.xml",
     "https://raw.githubusercontent.com/sparkssssssssss/epg/main/pp.xml.gz",
 )
-E12114_FALLBACK = "https://epg.pw/xmltv/epg_CN.xml.gz"
-EPGPW_URLS = (
-    "https://epg.pw/xmltv/epg_CN.xml.gz",
-    "https://epg.pw/xmltv/epg_CN.xml",
+# 第二级：电视猫 / 老张 EPG（51zmt），与 liliu.serv00.net/epg 站点同源。
+# taksssss/tv 每 2 小时同步一次，gitee 为主、github 为备，均为 gzip XMLTV。
+TVMAO_URLS = (
+    "https://gitee.com/taksssss/tv/raw/main/epg/51zmte1.xml.gz",
+    "https://raw.githubusercontent.com/taksssss/tv/main/epg/51zmte1.xml.gz",
+    "https://gitee.com/taksssss/tv/raw/main/epg/51zmt.xml.gz",
 )
 
 
 def load_external_sources(day_start, day_end):
-    """按优先级加载外部源：112114 → epg.pw。任一源失败只记录警告。"""
+    """按优先级加载外部源：112114 → 电视猫（老张 EPG 51zmt）。任一源失败只记录警告。"""
     sources = []
 
     root = fetch_xml(E112114_URLS)
@@ -251,19 +256,18 @@ def load_external_sources(day_start, day_end):
         else:
             log.warning("112114 XMLTV 中没有当天节目")
     else:
-        # 112114 完全不可用时，用 epg.pw 顶替第一级（仍按频道择优）
-        log.warning("112114 不可用，第一级改用 epg.pw")
+        log.warning("112114 不可用，将由电视猫源顶上")
 
-    # 第二级：epg.pw（覆盖央视卫视与地方台，频道 id 为数字，靠 display-name 匹配）
-    # 若 112114 已失败用 epg.pw 顶了第一级，这里仍加载一次，merge_day 会按列表顺序取
-    root = fetch_xml(EPGPW_URLS)
+    # 第二级：电视猫（老张 EPG 51zmt 镜像），覆盖央视卫视与凤凰等 112114 缺失频道。
+    # 频道 id 为数字，靠 display-name 匹配。
+    root = fetch_xml(TVMAO_URLS)
     if root is not None:
-        src = XMLTVSource(root, day_start, day_end, "epg.pw")
+        src = XMLTVSource(root, day_start, day_end, "电视猫")
         if src.programs:
             sources.append(src)
-            log.info("epg.pw 当天节目已加载：%d 个频道", len(src.programs))
+            log.info("电视猫（51zmt）当天节目已加载：%d 个频道", len(src.programs))
         else:
-            log.warning("epg.pw XMLTV 中没有当天节目")
+            log.warning("电视猫（51zmt）XMLTV 中没有当天节目")
 
     # 可选第三级：自定义源（如电信镜像），通过 TELECOM_EPG_URL 指定
     extra = tuple(u.strip() for u in os.environ.get("TELECOM_EPG_URL", "").split(",") if u.strip())
@@ -316,7 +320,7 @@ def build_merged_xml(g, recs, programs, raw, sources):
 
     tv = ET.Element("tv", {
         "generator": "gx-iptv-github",
-        "source": "112114（优先） > epg.pw（兜底） > 广西移动官方（当前节目）",
+        "source": "112114（优先） > 电视猫/老张EPG（兜底） > 广西移动官方（当前节目）",
     })
     seen = set()
     for r in recs:
