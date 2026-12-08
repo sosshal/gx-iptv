@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""只刷新 epg.xml：移动官方当前节目 + 112114 当天节目 + 可选电信源兜底。
+"""只刷新 epg.xml：按频道择优 112114 > epg.pw > 移动官方当前节目。
 
 频道表沿用 generate.py 里的抓取/归一化逻辑，但本脚本不写 channels.m3u，
 避免频道没变化时产生无意义提交。依赖同目录的 generate.py 和 epg_merge.py。
