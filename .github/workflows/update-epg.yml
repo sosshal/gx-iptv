@@ -1,10 +1,10 @@
-name: 刷新节目单（每30分钟）
+name: 刷新节目单（每10分钟）
 
-# 官方接口只提供“当前正在播出”的节目，所以每 30 分钟刷一次 epg.xml。
-# 避开整点，防止和每天 00:00 的频道更新任务撞车。
+# 每 10 分钟合并一次：移动官方当前节目 + 112114 当天节目（+可选电信源）。
+# 偏移 1 分钟，避免与整点任务和每天 08:00 的频道更新撞车。
 on:
   schedule:
-    - cron: '1,31 * * * *'
+    - cron: '1,11,21,31,41,51 * * * *'
   workflow_dispatch:
 
 concurrency:
@@ -28,6 +28,9 @@ jobs:
 
       - name: 只刷新 epg.xml
         timeout-minutes: 6
+        env:
+          # 可选：在仓库 Variables 中配置 TELECOM_EPG_URL 后启用广西电信兜底源
+          TELECOM_EPG_URL: ${{ vars.TELECOM_EPG_URL }}
         run: python3 generate_epg.py
 
       - name: 有变化才提交
@@ -44,7 +47,7 @@ jobs:
           fi
 
       # 同步更新 Releases 里的 epg.xml 附件，地址不变。
-      # 30 分钟远大于 GitHub CDN 缓存时间，--clobber 即可。
+      # 10 分钟间隔内用 --clobber 覆盖同一附件，保证订阅地址始终指向最新文件。
       - name: 更新 Releases 附件
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
