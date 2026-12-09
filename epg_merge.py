@@ -2,12 +2,12 @@
 # -*- coding: utf-8 -*-
 """外部 XMLTV EPG 源解析与多源合并。
 
-按天 + 逐级择优（不是按节目混合），生成今明两天（EPG_DAYS=2）节目。
-每一天对每个频道独立选源，因为 112114 只提供当天节目：
-  1) 112114：该天有节目就用
-  2) 电视猫（老张 EPG 51zmt 镜像，与 liliu.serv00.net/epg 同源）：该天 112114 没有才用
-  3) 广西移动官方「当前节目」：以上都没有、且落在该天时用
-  4) 占位：该天全都没有（不跨天）
+按天 + 逐级择优（不是按节目混合），只生成当天（EPG_DAYS=1）节目。
+对每个频道独立选源：
+  1) 112114：有当天节目就用
+  2) 电视猫（老张 EPG 51zmt 镜像，与 liliu.serv00.net/epg 同源）：112114 没有才用
+  3) 广西移动官方「当前节目」：以上都没有时用
+  4) 占位：全都没有
 可选自定义源（如广西电信镜像）通过环境变量 TELECOM_EPG_URL 追加。
 """
 import gzip
@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 
 CST = timezone(timedelta(hours=8))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36"
-EPG_DAYS = 2  # 生成今天 + 明天两天的节目
+EPG_DAYS = 1  # 只生成当天节目
 log = logging.getLogger("epg.merge")
 
 
@@ -86,7 +86,7 @@ def fmt_time(dt):
 
 
 def day_window(now=None, days=None):
-    """返回今明两天的窗口：今天 00:00 到后天 00:00（默认 EPG_DAYS=2 天）。"""
+    """返回当天窗口：今天 00:00 到明天 00:00（默认 EPG_DAYS=1 天）。"""
     now = now or datetime.now(CST)
     days = EPG_DAYS if days is None else days
     start = now.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -177,16 +177,13 @@ class XMLTVSource:
 
 
 def merge_day(recs, official, sources, day_start, day_end):
-    """按频道、按天逐级择优取节目源。
+    """按频道逐级择优取节目源（当前只生成当天，逻辑按天划分以保留扩展性）。
 
     对每一天的每一个频道，按 sources 顺序取第一个有该天节目的源：
       1) 112114：有该天节目就用
-      2) 电视猫（老张 EPG 51zmt 镜像）：112114 该天没有才用
+      2) 电视猫（老张 EPG 51zmt 镜像）：112114 没有才用
       3) 移动官方当前节目：以上都没有、且当前时段落在该天时用
-      4) 占位：该天全都没有
-
-    之所以按天而不是按频道整取：112114 只提供当天节目，若整频道采用
-    会导致第二天全空；按天择优可在保留优先级的同时用电视猫补齐次日。
+      4) 占位：全都没有
 
     official: {tvg_id: {"s":datetime,"e":datetime,"t":...,"d":...,"img":...}}
     sources: XMLTVSource 列表，按优先级排列（112114, 电视猫, ...）
@@ -337,7 +334,7 @@ def build_merged_xml(g, recs, programs, raw, sources):
 
     tv = ET.Element("tv", {
         "generator": "gx-iptv-github",
-        "source": "今明两天 | 112114（优先） > 电视猫/老张EPG（兜底） > 广西移动官方（当前节目）",
+        "source": "当天 | 112114（优先） > 电视猫/老张EPG（兜底） > 广西移动官方（当前节目）",
     })
     seen = set()
     for r in recs:
