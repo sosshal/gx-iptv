@@ -2,11 +2,12 @@
 # -*- coding: utf-8 -*-
 """外部 XMLTV EPG 源解析与多源合并。
 
-按频道逐级择优（不是按节目混合），生成今明两天（EPG_DAYS=2）节目：
-  1) 112114：有当天节目就整频道采用
-  2) 电视猫（老张 EPG 51zmt 镜像，与 liliu.serv00.net/epg 同源）：112114 没有才用
-  3) 广西移动官方「当前节目」：以上都没有时用
-  4) 占位：全都没有（按天生成，不跨天）
+按天 + 逐级择优（不是按节目混合），生成今明两天（EPG_DAYS=2）节目。
+每一天对每个频道独立选源，因为 112114 只提供当天节目：
+  1) 112114：该天有节目就用
+  2) 电视猫（老张 EPG 51zmt 镜像，与 liliu.serv00.net/epg 同源）：该天 112114 没有才用
+  3) 广西移动官方「当前节目」：以上都没有、且落在该天时用
+  4) 占位：该天全都没有（不跨天）
 可选自定义源（如广西电信镜像）通过环境变量 TELECOM_EPG_URL 追加。
 """
 import gzip
@@ -176,54 +177,61 @@ class XMLTVSource:
 
 
 def merge_day(recs, official, sources, day_start, day_end):
-    """按频道逐级择优取节目源。
+    """按频道、按天逐级择优取节目源。
 
-    优先级（按频道，不按节目混合）：
-      1) sources[0] = 112114：有当天节目就整频道采用
-      2) sources[1] = 电视猫（老张 EPG 51zmt 镜像）：112114 没有该频道才用
-      3) 移动官方当前节目：以上都没有时用
-      4) 占位：全都没有
+    对每一天的每一个频道，按 sources 顺序取第一个有该天节目的源：
+      1) 112114：有该天节目就用
+      2) 电视猫（老张 EPG 51zmt 镜像）：112114 该天没有才用
+      3) 移动官方当前节目：以上都没有、且当前时段落在该天时用
+      4) 占位：该天全都没有
+
+    之所以按天而不是按频道整取：112114 只提供当天节目，若整频道采用
+    会导致第二天全空；按天择优可在保留优先级的同时用电视猫补齐次日。
 
     official: {tvg_id: {"s":datetime,"e":datetime,"t":...,"d":...,"img":...}}
     sources: XMLTVSource 列表，按优先级排列（112114, 电视猫, ...）
     """
     result = {}
     stats = {"external": 0, "official_only": 0, "empty": 0, "by_source": {}}
+    n_days = max(1, int((day_end - day_start).total_seconds() // 86400 + 0.5))
     for rec in recs:
         tid = rec.get("tvg_id", "")
         if not tid or tid in result:
             continue
         off = official.get(tid)
-
-        # 逐级查找：命中第一个有当天节目的源即整频道采用
         items = []
-        used = ""
-        for src in sources:
-            found = src.programs_for(rec)
-            if found:
-                items = [dict(p) for p in found if p["s"] < day_end and p["e"] > day_start]
-                if items:
+        for d in range(n_days):
+            ds = day_start + timedelta(days=d)
+            de = ds + timedelta(days=1)
+
+            # 该天按源优先级择优：命中第一个有该天节目的源
+            day_items = []
+            used = ""
+            for src in sources:
+                found = src.programs_for(rec)
+                hit = [dict(p) for p in found if ds <= p["s"] < de and p["e"] > ds]
+                if hit:
+                    day_items = hit
                     used = src.label
                     break
-                items = []
+            if day_items:
+                items.extend(day_items)
+                stats["external"] += 1
+                stats["by_source"][used] = stats["by_source"].get(used, 0) + 1
+                continue
 
-        if items:
-            stats["external"] += 1
-            stats["by_source"][used] = stats["by_source"].get(used, 0) + 1
-        elif off:
-            # 外部源都没有该频道：仅用移动官方当前节目
-            items = [off]
-            stats["official_only"] += 1
-        else:
-            # 按天生成占位，避免一条跨越今明两天的超长节目
-            items = []
-            for d in range(max(1, EPG_DAYS)):
-                ds = day_start + timedelta(days=d)
-                items.append({
-                    "s": ds, "e": ds + timedelta(days=1), "t": "暂无节目信息",
-                    "d": "112114、电视猫及移动官方均未提供该频道当天节目",
-                    "img": "", "source": "placeholder",
-                })
+            # 该天无外部源：官方当前节目若落在该天则用它
+            if off and ds <= off["s"] < de:
+                items.append(dict(off))
+                stats["official_only"] += 1
+                continue
+
+            # 该天全都没有：写一条当天占位
+            items.append({
+                "s": ds, "e": de, "t": "暂无节目信息",
+                "d": "112114、电视猫及移动官方均未提供该频道当天节目",
+                "img": "", "source": "placeholder",
+            })
             stats["empty"] += 1
 
         seen = set()
