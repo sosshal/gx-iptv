@@ -2,11 +2,11 @@
 # -*- coding: utf-8 -*-
 """外部 XMLTV EPG 源解析与多源合并。
 
-按频道逐级择优（不是按节目混合）：
+按频道逐级择优（不是按节目混合），生成今明两天（EPG_DAYS=2）节目：
   1) 112114：有当天节目就整频道采用
   2) 电视猫（老张 EPG 51zmt 镜像，与 liliu.serv00.net/epg 同源）：112114 没有才用
   3) 广西移动官方「当前节目」：以上都没有时用
-  4) 占位：全都没有
+  4) 占位：全都没有（按天生成，不跨天）
 可选自定义源（如广西电信镜像）通过环境变量 TELECOM_EPG_URL 追加。
 """
 import gzip
@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 
 CST = timezone(timedelta(hours=8))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36"
+EPG_DAYS = 2  # 生成今天 + 明天两天的节目
 log = logging.getLogger("epg.merge")
 
 
@@ -83,10 +84,12 @@ def fmt_time(dt):
     return dt.strftime("%Y%m%d%H%M%S %z")
 
 
-def day_window(now=None):
+def day_window(now=None, days=None):
+    """返回今明两天的窗口：今天 00:00 到后天 00:00（默认 EPG_DAYS=2 天）。"""
     now = now or datetime.now(CST)
+    days = EPG_DAYS if days is None else days
     start = now.replace(hour=0, minute=0, second=0, microsecond=0)
-    return start, start + timedelta(days=1)
+    return start, start + timedelta(days=days)
 
 
 def fetch_xml(urls, timeout=25, retries=2):
@@ -212,11 +215,15 @@ def merge_day(recs, official, sources, day_start, day_end):
             items = [off]
             stats["official_only"] += 1
         else:
-            items = [{
-                "s": day_start, "e": day_end, "t": "暂无节目信息",
-                "d": "112114、电视猫及移动官方均未提供该频道当天节目",
-                "img": "", "source": "placeholder",
-            }]
+            # 按天生成占位，避免一条跨越今明两天的超长节目
+            items = []
+            for d in range(max(1, EPG_DAYS)):
+                ds = day_start + timedelta(days=d)
+                items.append({
+                    "s": ds, "e": ds + timedelta(days=1), "t": "暂无节目信息",
+                    "d": "112114、电视猫及移动官方均未提供该频道当天节目",
+                    "img": "", "source": "placeholder",
+                })
             stats["empty"] += 1
 
         seen = set()
@@ -322,7 +329,7 @@ def build_merged_xml(g, recs, programs, raw, sources):
 
     tv = ET.Element("tv", {
         "generator": "gx-iptv-github",
-        "source": "112114（优先） > 电视猫/老张EPG（兜底） > 广西移动官方（当前节目）",
+        "source": "今明两天 | 112114（优先） > 电视猫/老张EPG（兜底） > 广西移动官方（当前节目）",
     })
     seen = set()
     for r in recs:
