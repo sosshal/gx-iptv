@@ -10,9 +10,11 @@ on:
     - cron: '1,11,21,31,41,51 * * * *'
   workflow_dispatch:
 
+# 自触发链本身严格串行（每次运行等待 10 分钟后才触发下一次），无需取消在途运行。
+# 设为 false 可让每次运行正常显示 success；并发组仍能防止手动触发与自触发真正重叠。
 concurrency:
   group: iptv-epg
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
