@@ -2447,12 +2447,12 @@
   <programme channel="CCTV17" start="20261211233300 +0800" stop="20261211235900 +0800">
     <title lang="zh">田野欢歌-2025-61</title>
   </programme>
-  <programme channel="CCTVNEWS" start="20261211180000 +0800" stop="20261211181500 +0800">
-    <title lang="zh">今日世界</title>
+  <programme channel="CCTVNEWS" start="20261211181500 +0800" stop="20261211190000 +0800">
+    <title lang="zh">非洲直播室</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-4000k-576P-cctvennews/lhalsh.jpg" />
   </programme>
-  <programme channel="CGTN新闻" start="20261211180000 +0800" stop="20261211181500 +0800">
-    <title lang="zh">今日世界</title>
+  <programme channel="CGTN新闻" start="20261211181500 +0800" stop="20261211190000 +0800">
+    <title lang="zh">非洲直播室</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="CGTN纪实" start="20261211180000 +0800" stop="20261211183000 +0800">
@@ -4547,77 +4547,68 @@
   <programme channel="山东卫视" start="20261211231000 +0800" stop="20261211235900 +0800">
     <title lang="zh">精英剧场</title>
   </programme>
-  <programme channel="四川卫视" start="20261211003500 +0800" stop="20261211010700 +0800">
+  <programme channel="四川卫视" start="20261211003600 +0800" stop="20261211010800 +0800">
     <title lang="zh">沸腾吧火锅2</title>
   </programme>
-  <programme channel="四川卫视" start="20261211010700 +0800" stop="20261211014300 +0800">
+  <programme channel="四川卫视" start="20261211010800 +0800" stop="20261211014400 +0800">
     <title lang="zh">川菜开放日</title>
   </programme>
-  <programme channel="四川卫视" start="20261211014300 +0800" stop="20261211030500 +0800">
+  <programme channel="四川卫视" start="20261211014400 +0800" stop="20261211030800 +0800">
     <title lang="zh">我推的歌</title>
   </programme>
-  <programme channel="四川卫视" start="20261211030500 +0800" stop="20261211050200 +0800">
+  <programme channel="四川卫视" start="20261211030800 +0800" stop="20261211050300 +0800">
     <title lang="zh">天涯共此诗</title>
   </programme>
-  <programme channel="四川卫视" start="20261211050200 +0800" stop="20261211055500 +0800">
+  <programme channel="四川卫视" start="20261211050300 +0800" stop="20261211055600 +0800">
     <title lang="zh">午夜蝴蝶(2)</title>
   </programme>
-  <programme channel="四川卫视" start="20261211055500 +0800" stop="20261211070000 +0800">
+  <programme channel="四川卫视" start="20261211055600 +0800" stop="20261211070000 +0800">
     <title lang="zh">午夜蝴蝶(3)</title>
   </programme>
-  <programme channel="四川卫视" start="20261211070000 +0800" stop="20261211070100 +0800">
-    <title lang="zh">中华人民共和国国歌</title>
-  </programme>
-  <programme channel="四川卫视" start="20261211070100 +0800" stop="20261211073000 +0800">
+  <programme channel="四川卫视" start="20261211070000 +0800" stop="20261211073000 +0800">
     <title lang="zh">早安四川</title>
   </programme>
   <programme channel="四川卫视" start="20261211073000 +0800" stop="20261211073100 +0800">
-    <title lang="zh">早间气象</title>
+    <title lang="zh">旅游风景区气象信息</title>
   </programme>
   <programme channel="四川卫视" start="20261211073100 +0800" stop="20261211080100 +0800">
     <title lang="zh">剧精彩</title>
   </programme>
-  <programme channel="四川卫视" start="20261211080100 +0800" stop="20261211081300 +0800">
-    <title lang="zh">宇宙护卫队之百变霸王龙(41)</title>
-  </programme>
-  <programme channel="四川卫视" start="20261211081300 +0800" stop="20261211082500 +0800">
-    <title lang="zh">宇宙护卫队之百变霸王龙(42)</title>
-  </programme>
-  <programme channel="四川卫视" start="20261211082500 +0800" stop="20261211083800 +0800">
-    <title lang="zh">宇宙护卫队之百变霸王龙(43)</title>
+  <programme channel="四川卫视" start="20261211080100 +0800" stop="20261211083800 +0800">
+    <title lang="zh">宇宙护卫队之百变霸王龙</title>
   </programme>
   <programme channel="四川卫视" start="20261211083800 +0800" stop="20261211092500 +0800">
-    <title lang="zh">罗龙镇女人(8)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(8)</title>
   </programme>
   <programme channel="四川卫视" start="20261211092500 +0800" stop="20261211101900 +0800">
-    <title lang="zh">罗龙镇女人(9)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(9)</title>
   </programme>
   <programme channel="四川卫视" start="20261211101900 +0800" stop="20261211111900 +0800">
-    <title lang="zh">罗龙镇女人(10)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(10)</title>
   </programme>
-  <programme channel="四川卫视" start="20261211111900 +0800" stop="20261211121500 +0800">
-    <title lang="zh">罗龙镇女人(11)</title>
+  <programme channel="四川卫视" start="20261211111900 +0800" stop="20261211121600 +0800">
+    <title lang="zh">真情剧场:罗龙镇女人(11)</title>
   </programme>
-  <programme channel="四川卫视" start="20261211121500 +0800" stop="20261211122000 +0800">
+  <programme channel="四川卫视" start="20261211121600 +0800" stop="20261211122000 +0800">
     <title lang="zh">午间天气播报</title>
   </programme>
   <programme channel="四川卫视" start="20261211122000 +0800" stop="20261211132500 +0800">
-    <title lang="zh">罗龙镇女人(12)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(12)</title>
   </programme>
   <programme channel="四川卫视" start="20261211132500 +0800" stop="20261211141400 +0800">
-    <title lang="zh">罗龙镇女人(13)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(13)</title>
   </programme>
   <programme channel="四川卫视" start="20261211141400 +0800" stop="20261211150200 +0800">
-    <title lang="zh">罗龙镇女人(14)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(14)</title>
   </programme>
   <programme channel="四川卫视" start="20261211150200 +0800" stop="20261211155900 +0800">
-    <title lang="zh">罗龙镇女人(15)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(15)</title>
   </programme>
   <programme channel="四川卫视" start="20261211155900 +0800" stop="20261211165900 +0800">
-    <title lang="zh">罗龙镇女人(16)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(16)</title>
   </programme>
   <programme channel="四川卫视" start="20261211165900 +0800" stop="20261211180000 +0800">
-    <title lang="zh">罗龙镇女人(17)</title>
+    <title lang="zh">真情剧场:罗龙镇女人(17)</title>
   </programme>
   <programme channel="四川卫视" start="20261211180000 +0800" stop="20261211183000 +0800">
     <title lang="zh">四川超安逸</title>
@@ -4632,10 +4623,10 @@
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
   <programme channel="四川卫视" start="20261211193000 +0800" stop="20261211202500 +0800">
-    <title lang="zh">伟大的长征(6)</title>
+    <title lang="zh">金熊猫剧场:伟大的长征(6)</title>
   </programme>
   <programme channel="四川卫视" start="20261211202500 +0800" stop="20261211211600 +0800">
-    <title lang="zh">伟大的长征(7)</title>
+    <title lang="zh">金熊猫剧场:伟大的长征(7)</title>
   </programme>
   <programme channel="四川卫视" start="20261211211600 +0800" stop="20261211220000 +0800">
     <title lang="zh">成长吧!大熊猫2026</title>
@@ -4644,13 +4635,13 @@
     <title lang="zh">四川新闻联播</title>
   </programme>
   <programme channel="四川卫视" start="20261211222800 +0800" stop="20261211231100 +0800">
-    <title lang="zh">秋蝉(26)</title>
+    <title lang="zh">偶像剧场:秋蝉(26)</title>
   </programme>
   <programme channel="四川卫视" start="20261211231100 +0800" stop="20261211235500 +0800">
-    <title lang="zh">秋蝉(27)</title>
+    <title lang="zh">偶像剧场:秋蝉(27)</title>
   </programme>
   <programme channel="四川卫视" start="20261211235500 +0800" stop="20261211235900 +0800">
-    <title lang="zh">秋蝉(28)</title>
+    <title lang="zh">偶像剧场:秋蝉(28)</title>
   </programme>
   <programme channel="河南卫视" start="20261211000900 +0800" stop="20261211004500 +0800">
     <title lang="zh">纪录</title>
@@ -5393,79 +5384,91 @@
   <programme channel="河北卫视" start="20261211235800 +0800" stop="20261211235900 +0800">
     <title lang="zh">莲花楼(33)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211000000 +0800" stop="20261211002800 +0800">
-    <title lang="zh">记住乡愁</title>
+  <programme channel="辽宁卫视" start="20261211003500 +0800" stop="20261211011700 +0800">
+    <title lang="zh">老爸当家(3)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211002800 +0800" stop="20261211011500 +0800">
-    <title lang="zh">午夜剧场</title>
+  <programme channel="辽宁卫视" start="20261211011700 +0800" stop="20261211015900 +0800">
+    <title lang="zh">老爸当家(4)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211011500 +0800" stop="20261211020200 +0800">
-    <title lang="zh">午夜剧场</title>
+  <programme channel="辽宁卫视" start="20261211015900 +0800" stop="20261211024200 +0800">
+    <title lang="zh">老爸当家(5)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211020200 +0800" stop="20261211025000 +0800">
-    <title lang="zh">午夜剧场</title>
+  <programme channel="辽宁卫视" start="20261211024200 +0800" stop="20261211032400 +0800">
+    <title lang="zh">老爸当家(6)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211025000 +0800" stop="20261211033000 +0800">
-    <title lang="zh">欢乐集结号</title>
+  <programme channel="辽宁卫视" start="20261211032400 +0800" stop="20261211040600 +0800">
+    <title lang="zh">老爸当家(7)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211033000 +0800" stop="20261211034100 +0800">
-    <title lang="zh">风物辽宁</title>
+  <programme channel="辽宁卫视" start="20261211040600 +0800" stop="20261211044600 +0800">
+    <title lang="zh">老爸当家(8)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211034100 +0800" stop="20261211042300 +0800">
-    <title lang="zh">午夜剧场</title>
+  <programme channel="辽宁卫视" start="20261211044600 +0800" stop="20261211051600 +0800">
+    <title lang="zh">欢乐点点</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211042300 +0800" stop="20261211053900 +0800">
-    <title lang="zh">午夜剧场</title>
+  <programme channel="辽宁卫视" start="20261211051600 +0800" stop="20261211053600 +0800">
+    <title lang="zh">自驾吧!私享家</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211053900 +0800" stop="20261211063000 +0800">
-    <title lang="zh">黑土地</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211063000 +0800" stop="20261211070000 +0800">
-    <title lang="zh">第一时间</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211070000 +0800" stop="20261211073000 +0800">
-    <title lang="zh">第一时间</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211073000 +0800" stop="20261211080000 +0800">
-    <title lang="zh">食全食美</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211080000 +0800" stop="20261211084000 +0800">
-    <title lang="zh">动画片剧场</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211084000 +0800" stop="20261211093100 +0800">
-    <title lang="zh">白天剧场:二叔 38</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211093100 +0800" stop="20261211102400 +0800">
-    <title lang="zh">白天剧场:二叔 39</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211102400 +0800" stop="20261211110700 +0800">
-    <title lang="zh">白天剧场:二叔 40</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211110700 +0800" stop="20261211115300 +0800">
-    <title lang="zh">白天剧场:二叔</title>
-  </programme>
-  <programme channel="辽宁卫视" start="20261211115300 +0800" stop="20261211115900 +0800">
+  <programme channel="辽宁卫视" start="20261211053600 +0800" stop="20261211054100 +0800">
     <title lang="zh">带你游辽宁</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211115900 +0800" stop="20261211120000 +0800">
+  <programme channel="辽宁卫视" start="20261211054100 +0800" stop="20261211063000 +0800">
+    <title lang="zh">黑土地</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211063000 +0800" stop="20261211071500 +0800">
+    <title lang="zh">第一时间</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211071500 +0800" stop="20261211072500 +0800">
+    <title lang="zh">奋进“十五五”县计县策</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211072500 +0800" stop="20261211073000 +0800">
+    <title lang="zh">带你游辽宁</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211073000 +0800" stop="20261211080400 +0800">
+    <title lang="zh">乐享食光</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211080400 +0800" stop="20261211081900 +0800">
+    <title lang="zh">疾风劲射(11)</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211081900 +0800" stop="20261211083400 +0800">
+    <title lang="zh">疾风劲射(12)</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211083400 +0800" stop="20261211084000 +0800">
+    <title lang="zh">带你游辽宁</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211084000 +0800" stop="20261211093200 +0800">
+    <title lang="zh">白天剧场:二叔 38</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211093200 +0800" stop="20261211102500 +0800">
+    <title lang="zh">白天剧场:我的父亲母亲 1</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211102500 +0800" stop="20261211110800 +0800">
+    <title lang="zh">白天剧场:我的父亲母亲 2</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211110800 +0800" stop="20261211115300 +0800">
+    <title lang="zh">白天剧场:我的父亲母亲</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211115300 +0800" stop="20261211115800 +0800">
+    <title lang="zh">带你游辽宁</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211115800 +0800" stop="20261211120000 +0800">
     <title lang="zh">海洋预报</title>
   </programme>
   <programme channel="辽宁卫视" start="20261211120000 +0800" stop="20261211131000 +0800">
     <title lang="zh">说天下</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211131000 +0800" stop="20261211140000 +0800">
-    <title lang="zh">白天剧场:二叔 41</title>
+  <programme channel="辽宁卫视" start="20261211131000 +0800" stop="20261211135900 +0800">
+    <title lang="zh">白天剧场:我的父亲母亲 3</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211140000 +0800" stop="20261211145000 +0800">
-    <title lang="zh">白天剧场:二叔 42</title>
+  <programme channel="辽宁卫视" start="20261211135900 +0800" stop="20261211144800 +0800">
+    <title lang="zh">白天剧场:我的父亲母亲 4</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211145000 +0800" stop="20261211154000 +0800">
-    <title lang="zh">白天剧场:二叔 43</title>
+  <programme channel="辽宁卫视" start="20261211144800 +0800" stop="20261211153800 +0800">
+    <title lang="zh">白天剧场:我的父亲母亲 5</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211154000 +0800" stop="20261211162900 +0800">
-    <title lang="zh">白天剧场:二叔</title>
+  <programme channel="辽宁卫视" start="20261211153800 +0800" stop="20261211162800 +0800">
+    <title lang="zh">白天剧场:我的父亲母亲</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211162900 +0800" stop="20261211173400 +0800">
+  <programme channel="辽宁卫视" start="20261211162800 +0800" stop="20261211173400 +0800">
     <title lang="zh">欢乐集结号</title>
   </programme>
   <programme channel="辽宁卫视" start="20261211173400 +0800" stop="20261211180400 +0800">
@@ -5483,23 +5486,38 @@
   <programme channel="辽宁卫视" start="20261211190000 +0800" stop="20261211193100 +0800">
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211193100 +0800" stop="20261211202600 +0800">
+  <programme channel="辽宁卫视" start="20261211193100 +0800" stop="20261211194200 +0800">
+    <title lang="zh">带你游辽宁</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211194200 +0800" stop="20261211202600 +0800">
     <title lang="zh">北方剧场:幸福请你等等我(12)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211202600 +0800" stop="20261211211300 +0800">
+  <programme channel="辽宁卫视" start="20261211202600 +0800" stop="20261211210400 +0800">
     <title lang="zh">北方剧场:幸福请你等等我(13)</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211211300 +0800" stop="20261211220000 +0800">
+  <programme channel="辽宁卫视" start="20261211210400 +0800" stop="20261211210900 +0800">
+    <title lang="zh">带你游辽宁</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211210900 +0800" stop="20261211214500 +0800">
     <title lang="zh">故事刚刚好</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211220000 +0800" stop="20261211231200 +0800">
+  <programme channel="辽宁卫视" start="20261211214500 +0800" stop="20261211220300 +0800">
+    <title lang="zh">辽宁晚新闻</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211220300 +0800" stop="20261211223300 +0800">
     <title lang="zh">欢乐集结号</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211231200 +0800" stop="20261211235200 +0800">
-    <title lang="zh">欢乐集结号</title>
+  <programme channel="辽宁卫视" start="20261211223300 +0800" stop="20261211230400 +0800">
+    <title lang="zh">生活服务</title>
   </programme>
-  <programme channel="辽宁卫视" start="20261211235200 +0800" stop="20261211235900 +0800">
-    <title lang="zh">紫禁城</title>
+  <programme channel="辽宁卫视" start="20261211230400 +0800" stop="20261211231200 +0800">
+    <title lang="zh">纪录片:生命之歌</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211231200 +0800" stop="20261211231700 +0800">
+    <title lang="zh">带你游辽宁</title>
+  </programme>
+  <programme channel="辽宁卫视" start="20261211231700 +0800" stop="20261211235900 +0800">
+    <title lang="zh">欢乐点点</title>
   </programme>
   <programme channel="黑龙江卫视" start="20261211002200 +0800" stop="20261211005200 +0800">
     <title lang="zh">百年巨匠</title>
@@ -5891,53 +5909,50 @@
   <programme channel="江西卫视" start="20261211231900 +0800" stop="20261211235900 +0800">
     <title lang="zh">锻刀之绝地重生(40)</title>
   </programme>
-  <programme channel="山西卫视" start="20261211002000 +0800" stop="20261211010000 +0800">
-    <title lang="zh">热血剧场:神探狄仁杰3(13)</title>
+  <programme channel="山西卫视" start="20261211000300 +0800" stop="20261211010900 +0800">
+    <title lang="zh">神探狄仁杰3(12)</title>
   </programme>
-  <programme channel="山西卫视" start="20261211010000 +0800" stop="20261211014400 +0800">
-    <title lang="zh">热血剧场:神探狄仁杰3(14)</title>
+  <programme channel="山西卫视" start="20261211010900 +0800" stop="20261211021600 +0800">
+    <title lang="zh">神探狄仁杰3(13)</title>
   </programme>
-  <programme channel="山西卫视" start="20261211014400 +0800" stop="20261211023000 +0800">
-    <title lang="zh">黎明剧场</title>
+  <programme channel="山西卫视" start="20261211021600 +0800" stop="20261211041100 +0800">
+    <title lang="zh">闪闪的红星</title>
   </programme>
-  <programme channel="山西卫视" start="20261211023000 +0800" stop="20261211031500 +0800">
-    <title lang="zh">黎明剧场</title>
+  <programme channel="山西卫视" start="20261211041100 +0800" stop="20261211060900 +0800">
+    <title lang="zh">东进序曲</title>
   </programme>
-  <programme channel="山西卫视" start="20261211031500 +0800" stop="20261211035900 +0800">
-    <title lang="zh">黎明剧场</title>
+  <programme channel="山西卫视" start="20261211060900 +0800" stop="20261211062900 +0800">
+    <title lang="zh">喜乐汇</title>
   </programme>
-  <programme channel="山西卫视" start="20261211035900 +0800" stop="20261211042200 +0800">
-    <title lang="zh">国乐大典</title>
+  <programme channel="山西卫视" start="20261211062900 +0800" stop="20261211070000 +0800">
+    <title lang="zh">百年巨匠2</title>
   </programme>
-  <programme channel="山西卫视" start="20261211042200 +0800" stop="20261211050300 +0800">
-    <title lang="zh">清晨剧场</title>
+  <programme channel="山西卫视" start="20261211070000 +0800" stop="20261211070100 +0800">
+    <title lang="zh">中华人民共和国国歌</title>
   </programme>
-  <programme channel="山西卫视" start="20261211050300 +0800" stop="20261211054500 +0800">
-    <title lang="zh">清晨剧场</title>
-  </programme>
-  <programme channel="山西卫视" start="20261211054500 +0800" stop="20261211063000 +0800">
-    <title lang="zh">清晨剧场</title>
-  </programme>
-  <programme channel="山西卫视" start="20261211063000 +0800" stop="20261211070000 +0800">
-    <title lang="zh">纪录片:记住乡愁第二季</title>
-  </programme>
-  <programme channel="山西卫视" start="20261211070000 +0800" stop="20261211072300 +0800">
+  <programme channel="山西卫视" start="20261211070100 +0800" stop="20261211072500 +0800">
     <title lang="zh">山西新闻联播</title>
   </programme>
-  <programme channel="山西卫视" start="20261211072300 +0800" stop="20261211072500 +0800">
-    <title lang="zh">山西天气预报</title>
+  <programme channel="山西卫视" start="20261211072500 +0800" stop="20261211072800 +0800">
+    <title lang="zh">天气预报</title>
   </programme>
-  <programme channel="山西卫视" start="20261211072500 +0800" stop="20261211082000 +0800">
+  <programme channel="山西卫视" start="20261211072800 +0800" stop="20261211073400 +0800">
+    <title lang="zh">奋晋者说</title>
+  </programme>
+  <programme channel="山西卫视" start="20261211073400 +0800" stop="20261211081400 +0800">
     <title lang="zh">等着我</title>
   </programme>
-  <programme channel="山西卫视" start="20261211082000 +0800" stop="20261211084700 +0800">
-    <title lang="zh">动画片剧场</title>
+  <programme channel="山西卫视" start="20261211081400 +0800" stop="20261211083000 +0800">
+    <title lang="zh">疾风劲射(13)</title>
   </programme>
-  <programme channel="山西卫视" start="20261211084700 +0800" stop="20261211112000 +0800">
+  <programme channel="山西卫视" start="20261211083000 +0800" stop="20261211084700 +0800">
+    <title lang="zh">花漾银发学院</title>
+  </programme>
+  <programme channel="山西卫视" start="20261211084700 +0800" stop="20261211113100 +0800">
     <title lang="zh">经典老电影:三进山城</title>
   </programme>
-  <programme channel="山西卫视" start="20261211112000 +0800" stop="20261211123000 +0800">
-    <title lang="zh">经典老电影:</title>
+  <programme channel="山西卫视" start="20261211113100 +0800" stop="20261211123000 +0800">
+    <title lang="zh">经典老电影:突破乌江</title>
   </programme>
   <programme channel="山西卫视" start="20261211123000 +0800" stop="20261211125000 +0800">
     <title lang="zh">新闻午报</title>
@@ -5945,23 +5960,23 @@
   <programme channel="山西卫视" start="20261211125000 +0800" stop="20261211125700 +0800">
     <title lang="zh">山西天气预报</title>
   </programme>
-  <programme channel="山西卫视" start="20261211125700 +0800" stop="20261211140500 +0800">
+  <programme channel="山西卫视" start="20261211125700 +0800" stop="20261211141500 +0800">
     <title lang="zh">下午剧场:三国演义</title>
   </programme>
-  <programme channel="山西卫视" start="20261211140500 +0800" stop="20261211150200 +0800">
+  <programme channel="山西卫视" start="20261211141500 +0800" stop="20261211151300 +0800">
     <title lang="zh">下午剧场:三国演义</title>
   </programme>
-  <programme channel="山西卫视" start="20261211150200 +0800" stop="20261211160000 +0800">
+  <programme channel="山西卫视" start="20261211151300 +0800" stop="20261211161000 +0800">
     <title lang="zh">下午剧场:三国演义</title>
   </programme>
-  <programme channel="山西卫视" start="20261211160000 +0800" stop="20261211170700 +0800">
+  <programme channel="山西卫视" start="20261211161000 +0800" stop="20261211170800 +0800">
     <title lang="zh">下午剧场:三国演义</title>
   </programme>
-  <programme channel="山西卫视" start="20261211170700 +0800" stop="20261211181200 +0800">
+  <programme channel="山西卫视" start="20261211170800 +0800" stop="20261211181300 +0800">
     <title lang="zh">下午剧场:三国演义</title>
   </programme>
-  <programme channel="山西卫视" start="20261211181200 +0800" stop="20261211183000 +0800">
-    <title lang="zh">Exploring Shanxi发现山西</title>
+  <programme channel="山西卫视" start="20261211181300 +0800" stop="20261211183000 +0800">
+    <title lang="zh">发现山西</title>
   </programme>
   <programme channel="山西卫视" start="20261211183000 +0800" stop="20261211185300 +0800">
     <title lang="zh">山西新闻联播</title>
@@ -5973,19 +5988,28 @@
     <title lang="zh">转播中央新闻联播</title>
   </programme>
   <programme channel="山西卫视" start="20261211193800 +0800" stop="20261211202900 +0800">
-    <title lang="zh">黄金剧场</title>
+    <title lang="zh">黄金剧场:苦菜花33</title>
   </programme>
   <programme channel="山西卫视" start="20261211202900 +0800" stop="20261211211500 +0800">
-    <title lang="zh">黄金剧场</title>
+    <title lang="zh">黄金剧场:苦菜花34</title>
   </programme>
-  <programme channel="山西卫视" start="20261211211500 +0800" stop="20261211215000 +0800">
+  <programme channel="山西卫视" start="20261211211500 +0800" stop="20261211212500 +0800">
+    <title lang="zh">人说山西好地名</title>
+  </programme>
+  <programme channel="山西卫视" start="20261211212500 +0800" stop="20261211220200 +0800">
     <title lang="zh">晚间新闻</title>
   </programme>
-  <programme channel="山西卫视" start="20261211215000 +0800" stop="20261211225000 +0800">
-    <title lang="zh">电视剧</title>
+  <programme channel="山西卫视" start="20261211220200 +0800" stop="20261211223300 +0800">
+    <title lang="zh">电视剧:神探狄仁杰第三部14</title>
   </programme>
-  <programme channel="山西卫视" start="20261211225000 +0800" stop="20261211235900 +0800">
-    <title lang="zh">电视剧</title>
+  <programme channel="山西卫视" start="20261211223300 +0800" stop="20261211230200 +0800">
+    <title lang="zh">生活服务</title>
+  </programme>
+  <programme channel="山西卫视" start="20261211230200 +0800" stop="20261211232000 +0800">
+    <title lang="zh">电视剧:神探狄仁杰第三部15</title>
+  </programme>
+  <programme channel="山西卫视" start="20261211232000 +0800" stop="20261211235900 +0800">
+    <title lang="zh">电视剧:神探狄仁杰第三部16</title>
   </programme>
   <programme channel="云南卫视" start="20261211004500 +0800" stop="20261211015000 +0800">
     <title lang="zh">你的传奇之危机四伏(7)</title>
@@ -6680,74 +6704,98 @@
   <programme channel="甘肃卫视" start="20261211233000 +0800" stop="20261211235900 +0800">
     <title lang="zh">大漠枪神(40)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211000300 +0800" stop="20261211005700 +0800">
-    <title lang="zh">星光剧场:刀光枪影(43)</title>
+  <programme channel="内蒙古卫视" start="20261211000200 +0800" stop="20261211004400 +0800">
+    <title lang="zh">刀光枪影(40)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211005700 +0800" stop="20261211015200 +0800">
-    <title lang="zh">星光剧场:刀光枪影(44)</title>
+  <programme channel="内蒙古卫视" start="20261211004400 +0800" stop="20261211011500 +0800">
+    <title lang="zh">剿匪英雄(40)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211015200 +0800" stop="20261211024500 +0800">
-    <title lang="zh">星光剧场:刀光枪影(45)</title>
+  <programme channel="内蒙古卫视" start="20261211011500 +0800" stop="20261211014600 +0800">
+    <title lang="zh">剿匪英雄(41)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211024500 +0800" stop="20261211034600 +0800">
-    <title lang="zh">马兰花开</title>
+  <programme channel="内蒙古卫视" start="20261211014600 +0800" stop="20261211021700 +0800">
+    <title lang="zh">剿匪英雄(42)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211034600 +0800" stop="20261211043000 +0800">
-    <title lang="zh">开卷有理</title>
+  <programme channel="内蒙古卫视" start="20261211021700 +0800" stop="20261211024800 +0800">
+    <title lang="zh">剿匪英雄(43)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211043000 +0800" stop="20261211052000 +0800">
-    <title lang="zh">福彩草原情</title>
+  <programme channel="内蒙古卫视" start="20261211024800 +0800" stop="20261211033900 +0800">
+    <title lang="zh">剿匪英雄(44)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211052000 +0800" stop="20261211061200 +0800">
-    <title lang="zh">清晨剧场</title>
+  <programme channel="内蒙古卫视" start="20261211033900 +0800" stop="20261211040900 +0800">
+    <title lang="zh">世界·观</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211061200 +0800" stop="20261211070700 +0800">
-    <title lang="zh">清晨剧场</title>
+  <programme channel="内蒙古卫视" start="20261211040900 +0800" stop="20261211050000 +0800">
+    <title lang="zh">世界·观</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211070700 +0800" stop="20261211073000 +0800">
-    <title lang="zh">福彩草原情</title>
+  <programme channel="内蒙古卫视" start="20261211050000 +0800" stop="20261211054100 +0800">
+    <title lang="zh">冰锋(6)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211073000 +0800" stop="20261211080000 +0800">
+  <programme channel="内蒙古卫视" start="20261211054100 +0800" stop="20261211062500 +0800">
+    <title lang="zh">冰锋(7)</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211062500 +0800" stop="20261211070000 +0800">
+    <title lang="zh">海底小纵队7</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211070000 +0800" stop="20261211073000 +0800">
+    <title lang="zh">草原晨曲</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211073000 +0800" stop="20261211075500 +0800">
     <title lang="zh">内蒙古新闻联播</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211080000 +0800" stop="20261211084300 +0800">
-    <title lang="zh">动画片剧场</title>
+  <programme channel="内蒙古卫视" start="20261211075500 +0800" stop="20261211080000 +0800">
+    <title lang="zh">天气预报</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211084300 +0800" stop="20261211092600 +0800">
+  <programme channel="内蒙古卫视" start="20261211080000 +0800" stop="20261211080600 +0800">
+    <title lang="zh">草原音画</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211080600 +0800" stop="20261211083700 +0800">
     <title lang="zh">经典剧场:三国(44)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211092600 +0800" stop="20261211101700 +0800">
+  <programme channel="内蒙古卫视" start="20261211083700 +0800" stop="20261211090800 +0800">
     <title lang="zh">经典剧场:三国(45)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211101700 +0800" stop="20261211110800 +0800">
+  <programme channel="内蒙古卫视" start="20261211090800 +0800" stop="20261211094900 +0800">
     <title lang="zh">经典剧场:三国(46)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211110800 +0800" stop="20261211120000 +0800">
+  <programme channel="内蒙古卫视" start="20261211094900 +0800" stop="20261211103300 +0800">
     <title lang="zh">经典剧场:三国(47)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211120000 +0800" stop="20261211122200 +0800">
+  <programme channel="内蒙古卫视" start="20261211103300 +0800" stop="20261211111400 +0800">
+    <title lang="zh">经典剧场:三国(48)</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211111400 +0800" stop="20261211120000 +0800">
+    <title lang="zh">经典剧场:三国(49)</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211120000 +0800" stop="20261211122300 +0800">
     <title lang="zh">正午时光</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211122200 +0800" stop="20261211130500 +0800">
-    <title lang="zh">传奇剧场:山河同在(16)</title>
+  <programme channel="内蒙古卫视" start="20261211122300 +0800" stop="20261211130600 +0800">
+    <title lang="zh">传奇剧场:山河同在16</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211130500 +0800" stop="20261211135600 +0800">
-    <title lang="zh">传奇剧场:山河同在(17)</title>
+  <programme channel="内蒙古卫视" start="20261211130600 +0800" stop="20261211134700 +0800">
+    <title lang="zh">传奇剧场:山河同在17</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211135600 +0800" stop="20261211144700 +0800">
-    <title lang="zh">传奇剧场:山河同在(18)</title>
+  <programme channel="内蒙古卫视" start="20261211134700 +0800" stop="20261211142900 +0800">
+    <title lang="zh">传奇剧场:山河同在10</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211144700 +0800" stop="20261211153800 +0800">
-    <title lang="zh">传奇剧场:山河同在(19)</title>
+  <programme channel="内蒙古卫视" start="20261211142900 +0800" stop="20261211151000 +0800">
+    <title lang="zh">传奇剧场:山河同在19</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211153800 +0800" stop="20261211162800 +0800">
-    <title lang="zh">传奇剧场:山河同在(20)</title>
+  <programme channel="内蒙古卫视" start="20261211151000 +0800" stop="20261211155100 +0800">
+    <title lang="zh">传奇剧场:山河同在20</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211162800 +0800" stop="20261211172000 +0800">
-    <title lang="zh">传奇剧场:山河同在(21)</title>
+  <programme channel="内蒙古卫视" start="20261211155100 +0800" stop="20261211163200 +0800">
+    <title lang="zh">传奇剧场:山河同在21</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211172000 +0800" stop="20261211183000 +0800">
-    <title lang="zh">传奇剧场:山河同在(22)</title>
+  <programme channel="内蒙古卫视" start="20261211163200 +0800" stop="20261211171500 +0800">
+    <title lang="zh">传奇剧场:山河同在22</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211171500 +0800" stop="20261211180000 +0800">
+    <title lang="zh">传奇剧场:山河同在23</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211180000 +0800" stop="20261211183000 +0800">
+    <title lang="zh">一线观察</title>
   </programme>
   <programme channel="内蒙古卫视" start="20261211183000 +0800" stop="20261211190000 +0800">
     <title lang="zh">内蒙古新闻联播</title>
@@ -6758,23 +6806,32 @@
   <programme channel="内蒙古卫视" start="20261211193600 +0800" stop="20261211201200 +0800">
     <title lang="zh">北方剧场:党的女儿(8)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211201200 +0800" stop="20261211212500 +0800">
+  <programme channel="内蒙古卫视" start="20261211201200 +0800" stop="20261211205600 +0800">
     <title lang="zh">北方剧场:党的女儿(9)</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211212500 +0800" stop="20261211214500 +0800">
+  <programme channel="内蒙古卫视" start="20261211205600 +0800" stop="20261211212800 +0800">
+    <title lang="zh">晚间剧场:我哥我嫂30</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211212800 +0800" stop="20261211213300 +0800">
+    <title lang="zh">爱上内蒙古</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211213300 +0800" stop="20261211214100 +0800">
+    <title lang="zh">纪录片:一路阳光18</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211214100 +0800" stop="20261211221000 +0800">
+    <title lang="zh">电视剧</title>
+  </programme>
+  <programme channel="内蒙古卫视" start="20261211221000 +0800" stop="20261211223000 +0800">
     <title lang="zh">今晚播报</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211214500 +0800" stop="20261211220000 +0800">
-    <title lang="zh">一线观察</title>
+  <programme channel="内蒙古卫视" start="20261211223000 +0800" stop="20261211231300 +0800">
+    <title lang="zh">星光剧场一:刀光枪影42</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211220000 +0800" stop="20261211230600 +0800">
-    <title lang="zh">蔚蓝的故乡</title>
+  <programme channel="内蒙古卫视" start="20261211231300 +0800" stop="20261211235600 +0800">
+    <title lang="zh">星光剧场一:刀光枪影43</title>
   </programme>
-  <programme channel="内蒙古卫视" start="20261211230600 +0800" stop="20261211234700 +0800">
-    <title lang="zh">星光剧场</title>
-  </programme>
-  <programme channel="内蒙古卫视" start="20261211234700 +0800" stop="20261211235900 +0800">
-    <title lang="zh">星光剧场</title>
+  <programme channel="内蒙古卫视" start="20261211235600 +0800" stop="20261211235900 +0800">
+    <title lang="zh">星光剧场一:刀光枪影44</title>
   </programme>
   <programme channel="新疆卫视" start="20261211002500 +0800" stop="20261211005200 +0800">
     <title lang="zh">真实纪录</title>
@@ -7530,12 +7587,12 @@
   <programme channel="西藏卫视" start="20261211232700 +0800" stop="20261211235900 +0800">
     <title lang="zh">九个弹孔</title>
   </programme>
-  <programme channel="西藏卫视藏语频道" start="20261211180350 +0800" stop="20261211181850 +0800">
-    <title lang="zh">邦锦梅朵</title>
+  <programme channel="西藏卫视藏语频道" start="20261211181850 +0800" stop="20261211182306 +0800">
+    <title lang="zh">品牌广告</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/zangyustv/xzwszypdhbpdt.jpg" />
   </programme>
-  <programme channel="兵团卫视(标清)" start="20261211174200 +0800" stop="20261211181100 +0800">
-    <title lang="zh">生活服务</title>
+  <programme channel="兵团卫视(标清)" start="20261211181100 +0800" stop="20261211182700 +0800">
+    <title lang="zh">石榴花开籽籽同心</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="兵团卫视" start="20261211012900 +0800" stop="20261211021800 +0800">
@@ -8483,16 +8540,16 @@
   <programme channel="百色综合" start="20261211233000 +0800" stop="20261211235900 +0800">
     <title lang="zh">午夜剧场</title>
   </programme>
-  <programme channel="百色综合频道" start="20261211173500 +0800" stop="20261211181000 +0800">
-    <title lang="zh">中国城市报道</title>
+  <programme channel="百色综合频道" start="20261211181000 +0800" stop="20261211182500 +0800">
+    <title lang="zh">健康与家庭</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="百色公共" start="20261211180000 +0800" stop="20261211183500 +0800">
     <title lang="zh">动画乐园</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-gxbaisegg/BSGGPDHHBGX1102.jpg" />
   </programme>
-  <programme channel="河池新闻综合" start="20261211180000 +0800" stop="20261211181000 +0800">
-    <title lang="zh">节目预告</title>
+  <programme channel="河池新闻综合" start="20261211181000 +0800" stop="20261211183100 +0800">
+    <title lang="zh">动画剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="河池南丹" start="20261211180000 +0800" stop="20261211200000 +0800">
@@ -8622,8 +8679,8 @@
     <title lang="zh">晚间剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="来宾电视台综合" start="20261211180000 +0800" stop="20261211181500 +0800">
-    <title lang="zh">安全与法</title>
+  <programme channel="来宾电视台综合" start="20261211181500 +0800" stop="20261211183000 +0800">
+    <title lang="zh">古聊古去</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/SD-3000k-576P-gxlaibinzh/LBZHPDHHBGX1110.jpg" />
   </programme>
   <programme channel="来宾综合" start="20261211000500 +0800" stop="20261211002500 +0800">
@@ -8746,8 +8803,8 @@
   <programme channel="崇左综合" start="20261211232400 +0800" stop="20261211235900 +0800">
     <title lang="zh">午夜剧场</title>
   </programme>
-  <programme channel="崇左综合频道" start="20261211165500 +0800" stop="20261211181500 +0800">
-    <title lang="zh">娱乐现场</title>
+  <programme channel="崇左综合频道" start="20261211181500 +0800" stop="20261211190000 +0800">
+    <title lang="zh">少儿节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="优漫卡通" start="20261211180000 +0800" stop="20261211182500 +0800">
@@ -9742,8 +9799,8 @@
     <title lang="zh">梦想总动员</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="炫动卡通" start="20261211175800 +0800" stop="20261211181200 +0800">
-    <title lang="zh">聪明的顺溜第二季17</title>
+  <programme channel="炫动卡通" start="20261211181200 +0800" stop="20261211182700 +0800">
+    <title lang="zh">聪明的顺溜第二季18</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xuandongkaton/xuandongkaton.jpg" />
   </programme>
   <programme channel="金鹰卡通" start="20261211000000 +0800" stop="20261211001000 +0800">
@@ -10764,8 +10821,8 @@
     <title lang="zh">珍膳私享特膳粉第九期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//junlvjc17tvlbpdt08.jpg" />
   </programme>
-  <programme channel="动作电影" start="20261211173424 +0800" stop="20261211180923 +0800">
-    <title lang="zh">神飞航天研发太空一眼亮蓝莓叶黄素酯固体饮料-渠道（右）</title>
+  <programme channel="动作电影" start="20261211180923 +0800" stop="20261211194925 +0800">
+    <title lang="zh">街头霸王</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//dongzuody17tvlbpdt04.jpg" />
   </programme>
   <programme channel="古装剧场" start="20261211175129 +0800" stop="20261211182128 +0800">
@@ -10780,16 +10837,16 @@
     <title lang="zh">狄仁杰之通天谜案</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jingsongxy17tvlbpdt03.jpg" />
   </programme>
-  <programme channel="热播精选" start="20261211174428 +0800" stop="20261211181427 +0800">
-    <title lang="zh">珍膳私享特膳粉第九期</title>
+  <programme channel="热播精选" start="20261211181427 +0800" stop="20261211185903 +0800">
+    <title lang="zh">05_危机迷雾</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xiqumd/191206rbjxpdt.jpg" />
   </programme>
-  <programme channel="爱情喜剧" start="20261211174836 +0800" stop="20261211181835 +0800">
-    <title lang="zh">珍膳私享特膳粉第九期</title>
+  <programme channel="爱情喜剧" start="20261211181835 +0800" stop="20261211190434 +0800">
+    <title lang="zh">27_舍不得星星</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//aiqingxj17tvlbpdt02.jpg" />
   </programme>
-  <programme channel="精品大剧" start="20261211174453 +0800" stop="20261211181452 +0800">
-    <title lang="zh">珍膳私享特膳粉第九期</title>
+  <programme channel="精品大剧" start="20261211181452 +0800" stop="20261211190108 +0800">
+    <title lang="zh">42_奔腾年代</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jdaju170304jpdjkdpdt.jpg" />
   </programme>
   <programme channel="黑莓电影" start="20261211165440 +0800" stop="20261211184056 +0800">
@@ -11175,8 +11232,8 @@
     <title lang="zh">户外探险</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/MIGU-8000k-1080P-jcgcw/JCGCWHBHB1009.jpg" />
   </programme>
-  <programme channel="精品综合" start="20261211174856 +0800" stop="20261211181855 +0800">
-    <title lang="zh">珍膳私享特膳粉第九期</title>
+  <programme channel="精品综合" start="20261211181855 +0800" stop="20261211190504 +0800">
+    <title lang="zh">11_很想很想你</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/mingxingdp/191206jpzhpdt.jpg" />
   </programme>
   <programme channel="精品萌宠" start="20261211170956 +0800" stop="20261211183832 +0800">
@@ -11187,16 +11244,16 @@
     <title lang="zh">珍膳私享特膳粉第九期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/saishijx/19NCJQTJWT20.jpg" />
   </programme>
-  <programme channel="优购物" start="20261211172000 +0800" stop="20261211181000 +0800">
-    <title lang="zh">戴维森益节葆HMB蛋壳膜压片糖果会员组</title>
+  <programme channel="优购物" start="20261211181000 +0800" stop="20261211185000 +0800">
+    <title lang="zh">(券)自然之臻阿拉斯加鳕鱼惠选组</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="家有购物" start="20261211180100 +0800" stop="20261211184000 +0800">
     <title lang="zh">购物节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国天气" start="20261211180600 +0800" stop="20261211181100 +0800">
-    <title lang="zh">中国天然氧吧天气预报</title>
+  <programme channel="中国天气" start="20261211181100 +0800" stop="20261211182100 +0800">
+    <title lang="zh">节气陪你过日子</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="乘风2026" start="20261211180000 +0800" stop="20261211200000 +0800">
