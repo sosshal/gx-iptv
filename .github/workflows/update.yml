@@ -9,12 +9,13 @@ on:
       - generate.py
       - generate_epg.py
       - epg_merge.py
+      - add_catchup.py
+      - build_past.py
       - .github/workflows/update.yml
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
 
-# 防止两次运行交叠；新运行会取消卡住的旧运行
 concurrency:
   group: update-iptv
   cancel-in-progress: true
@@ -40,16 +41,20 @@ jobs:
           REPO: ${{ github.repository }}
           TELECOM_EPG_URL: ${{ vars.TELECOM_EPG_URL }}
         run: |
-          # 频道任务只写 channels.m3u；epg.xml 统一由 generate_epg.py 多源合并生成
           python3 generate.py --skip-epg --epg-url "https://raw.githubusercontent.com/${REPO}/main/epg.xml" --min-channels 20
-          # 分类名称统一简化为：央视 / 卫视 / 本地 / 特色
           sed -i 's/卫视（含中国港澳台）/卫视/g; s/广西本地/本地/g; s/特色频道（其他台）/特色/g' channels.m3u
+          # 补回看参数（catchup-source 指向 TVOD 回看地址），酷9 点旧节目即可回看
+          python3 add_catchup.py channels.m3u
+
+      - name: 生成历史回看节目单（近 3 天）
+        timeout-minutes: 10
+        run: python3 build_past.py --days 3 --out epg-past.xml
 
       - name: 有变化才提交
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add channels.m3u epg.xml
+          git add channels.m3u epg.xml epg-past.xml
           if git diff --staged --quiet; then
             echo "没有实质变化，跳过提交"
           else
@@ -58,10 +63,6 @@ jobs:
             git push
           fi
 
-      # 播放器订阅固定地址（latest 会自动指向新 tag）：
-      # https://github.com/<owner>/<repo>/releases/latest/download/channels.m3u
-      # https://github.com/<owner>/<repo>/releases/latest/download/epg.xml
-      # 每次换 tag 是为了绕开 GitHub 附件 CDN 缓存，保证订阅端立刻拿到新文件。
       - name: 发布两个文件到 Releases
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -69,7 +70,7 @@ jobs:
           TAG="iptv-$(date -u +%Y%m%d%H%M%S)"
           gh release create "$TAG" channels.m3u epg.xml \
             --title "最新频道与节目单" \
-            --notes "每次工作流运行自动更新。频道源 channels.m3u，节目源 epg.xml。"
+            --notes "每次工作流运行自动更新。频道源 channels.m3u，节目源 epg.xml（含近 3 天回看）。"
           for old in $(gh release list --limit 100 --json tagName --jq '.[].tagName'); do
             if [ "$old" != "$TAG" ]; then
               gh release delete "$old" --yes
