@@ -3110,10 +3110,6 @@
   <programme channel="CCTV1" start="20261216234900 +0800" stop="20261217000000 +0800">
     <title lang="zh">電視劇 駐站</title>
   </programme>
-  <programme channel="CCTV1" start="20261218000000 +0800" stop="20261218004200 +0800">
-    <title lang="zh">非遗里的中国(第五季)-山东济宁篇</title>
-    <desc lang="zh">《非遗里的中国》通过非遗创新秀演、沉浸体验、还原绝技等全新的方式来打开非遗，多维度呈现非遗的创新成果、历史底蕴、中国智慧、东方美学。节目展现非遗在新时代迸发出的焕新力量，呈现非遗时光流变中的一脉相承与继往开来。收起</desc>
-  </programme>
   <programme channel="CCTV1" start="20261218004200 +0800" stop="20261218011200 +0800">
     <title lang="zh">今日说法-2026-231</title>
     <desc lang="zh">《今日说法》是中央电视台于1999年1月2日推出一个全新的法制栏目，《今日说法》采取以案说法、大众参与、专家评说的节目样式。 栏目宗旨：重在普法，监督执法，推动立法，为百姓办实事。在98—99年度全国法制节目评比中，《今日说法》荣获栏目类一等奖，短片类和系列片类二等奖；在第五届法制节目“金剑奖”评比中，荣获栏目类一等奖，主持人类节目二等奖。初生他诞生于1999年初——中国电视烽烟四起的“战国时期”，这是一个充斥着竞争、更替、代谢、演变的时代，也是一个充满机遇、挑战、传说、奇迹的时代。因为一年365天每天给百姓讲一个故事，每天告诉大家一个法律点，所以他的名字叫《今日说法》。《今日说法》以隶属中央电视台社教中心的微妙身份却扛起了第一面“法制栏目”大旗，初生“战国”的他立足草根，并以“人文关怀”的理想踏上了一条“平民化”的现实道路。性格敏感的他有着复杂的性格：锐利而内敛，傲然而恭谦，执着而隐忍，张扬而低调，正因为这复杂的性格催生了他全面的关注力，继而健全了他丰富的思考力，也正是这性格让他赋予了自己责任感，并最终产生了上承国家法制进程，下启百姓法制意识的行为能力。奋斗《今日说法》是敢为人先的，十年前厚积薄发于央视一套节目的他如今用自身的实力在综合频道开辟了属于自己的黄金时段。十年磨一剑，锋寒两刃间，他秉承这把正义之剑，用道德与法制的锋刃荡涤阴暗、丑恶，纵横冲锋，驰骋笑傲。十年前为旗手的他也许是孤独的，如今领军的他已不是一个人在战斗。追求从勇往直前、无所谓惧到收放自如、张驰有度，不断更新的血液保持着他的活力，不断积累的经验充实了他的头脑，《今日说法》将“处庙堂之高”而忧国、“处江湖之远”而忧民合而为一，并将“高”“远”贯之，释之以“法制”，“知人者智，自知者明。胜人者有力，自胜者强”。不断挑战自我的《今日说法》始终迈着自己的坚定步伐实现着自己的目标——“点滴记录中国法制进程”。地位《今日说法》凭借“标准化生产流程监控”和“人员绩效考核”两个杀手锏在全台四百个栏目中数次争得收视率第三，综合实力排名始终位居前两位，成为各栏目争先效仿的典范。李长春批示“《今日说法》是‘三贴近’的典型”，刘云山也认为“《今日说法》开创了‘绿色收视’的奇迹”</desc>
@@ -15524,8 +15520,8 @@
     <title lang="zh">发现中国-记住乡愁第四季30</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国教育台4" start="20261218060000 +0800" stop="20261218062000 +0800">
-    <title lang="zh">金牌体育课</title>
+  <programme channel="中国教育台4" start="20261218062000 +0800" stop="20261218070000 +0800">
+    <title lang="zh">职教前沿·新双高专业解码</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="乘风2026" start="20261218060000 +0800" stop="20261218080000 +0800">
@@ -16189,7 +16185,131 @@
   <programme channel="优漫卡通" start="20261216233000 +0800" stop="20261216235959 +0800">
     <title lang="zh">海底小纵队</title>
   </programme>
-  <programme channel="优漫卡通" start="20261218000000 +0800" stop="20261218020000 +0800">
+  <programme channel="优漫卡通" start="20261218000000 +0800" stop="20261218010000 +0800">
+    <title lang="zh">故宫里的大怪兽</title>
+    <desc lang="zh">网络动画片《故宫里的大怪兽之洞光宝石的秘密》是由腾讯视频、原力动画和kidsland凯知乐联合出品的作品。讲述了11岁的普通女孩李小雨在故宫意外捡到一只神奇的宝石耳环，由此闯入了隐藏在故宫里的神兽世界，展开了一段不同寻常的奇幻冒险。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218010000 +0800" stop="20261218050000 +0800">
+    <title lang="zh">糖小兔</title>
+    <desc lang="zh">暂无节目描述</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218050000 +0800" stop="20261218060000 +0800">
+    <title lang="zh">精灵梦叶罗丽</title>
+    <desc lang="zh">讲述的是有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。一个普通的孩子因为获得了具有魔法的夜萝莉娃娃而进入了梦幻世界的故事。有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218060000 +0800" stop="20261218070000 +0800">
+    <title lang="zh">故宫里的大怪兽</title>
+    <desc lang="zh">网络动画片《故宫里的大怪兽之洞光宝石的秘密》是由腾讯视频、原力动画和kidsland凯知乐联合出品的作品。讲述了11岁的普通女孩李小雨在故宫意外捡到一只神奇的宝石耳环，由此闯入了隐藏在故宫里的神兽世界，展开了一段不同寻常的奇幻冒险。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218070000 +0800" stop="20261218074000 +0800">
+    <title lang="zh">开心超人联盟之星之力</title>
+    <desc lang="zh">《开心超人联盟之星之力》由广东明星创意动画有限公司制作，已经在2020年2月全国国产电视动画片制作备案公示剧目公布，预计今年内上映。讲述了超人们在星际联盟的帮助下拯救伽罗的故事！</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218074000 +0800" stop="20261218080000 +0800">
+    <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
+    <desc lang="zh">暂无节目描述</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218080000 +0800" stop="20261218083000 +0800">
+    <title lang="zh">小凉帽之白豚湾奇遇</title>
+    <desc lang="zh">小凉帽阿凉和阿妹来到了白豚湾小表哥家，这里有多姿多彩的海洋生物、美轮美奂的海底世界，还有传说中的海珠神女和神奇的海灵珠。这次冒险他们要面对海底的未知生物与窃取了海灵珠的黑商，当白豚湾遭遇大危机时，阿凉凭借着凉帽魔法，以及善良，智慧和勇气，和同伴们一起战胜了操控海底动物的黑商和海巫，度过了一个惊心动魄的假期。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218083000 +0800" stop="20261218090000 +0800">
+    <title lang="zh">海底小纵队</title>
+    <desc lang="zh">该片以海洋作为故事上演的舞台，讲述了八个居住在神秘基地——章鱼堡的可爱小动物，组成海底探险小队，不断解决海底事故、排除困扰的故事。动画以科学性、趣味性、教育性为主导，兼顾孩子的好奇心与求知欲，融合了动作、探险、海洋生物科学课程以及学龄前团队协作等内容，是一部海洋知识大百科。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218090000 +0800" stop="20261218100000 +0800">
+    <title lang="zh">精灵梦叶罗丽</title>
+    <desc lang="zh">讲述的是有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。一个普通的孩子因为获得了具有魔法的夜萝莉娃娃而进入了梦幻世界的故事。有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218100000 +0800" stop="20261218110000 +0800">
+    <title lang="zh">故宫里的大怪兽</title>
+    <desc lang="zh">网络动画片《故宫里的大怪兽之洞光宝石的秘密》是由腾讯视频、原力动画和kidsland凯知乐联合出品的作品。讲述了11岁的普通女孩李小雨在故宫意外捡到一只神奇的宝石耳环，由此闯入了隐藏在故宫里的神兽世界，展开了一段不同寻常的奇幻冒险。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218110000 +0800" stop="20261218114000 +0800">
+    <title lang="zh">开心超人联盟之星之力</title>
+    <desc lang="zh">《开心超人联盟之星之力》由广东明星创意动画有限公司制作，已经在2020年2月全国国产电视动画片制作备案公示剧目公布，预计今年内上映。讲述了超人们在星际联盟的帮助下拯救伽罗的故事！</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218114000 +0800" stop="20261218120000 +0800">
+    <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
+    <desc lang="zh">暂无节目描述</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218120000 +0800" stop="20261218123000 +0800">
+    <title lang="zh">大脚丫恐龙家族</title>
+    <desc lang="zh">《大脚丫恐龙家族》是国内首部恐龙合家欢家庭情景喜剧动画片，讲述了居住在大脚丫恐龙岛的大脚丫恐龙一家，乘坐超级蛋屋来到地球核心，去往随机时间、随机地点，开启神秘有趣冒险之旅的故事。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218123000 +0800" stop="20261218125500 +0800">
+    <title lang="zh">来玩吧</title>
+    <desc lang="zh">漫卡通新少儿栏目《来玩吧》</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218125500 +0800" stop="20261218135500 +0800">
+    <title lang="zh">精灵梦叶罗丽</title>
+    <desc lang="zh">讲述的是有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。一个普通的孩子因为获得了具有魔法的夜萝莉娃娃而进入了梦幻世界的故事。有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218135500 +0800" stop="20261218140000 +0800">
+    <title lang="zh">新大头儿子和小头爸爸英雄梦</title>
+    <desc lang="zh">本片讲述了大头儿子在成长的过程中，向英雄学习，幻想自己是身怀绝技的大英雄，能够帮助弱小，解决困难。大头儿子学习的英雄不是那些会特异功能的超人，而是为我们的社会进步做出杰出贡献的名人，以及日常生活中的平民英雄。在这些真英雄的激励下，大头儿子也渐渐培养出了勇敢、坚毅、正直善良的性格</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218140000 +0800" stop="20261218150000 +0800">
+    <title lang="zh">故宫里的大怪兽</title>
+    <desc lang="zh">网络动画片《故宫里的大怪兽之洞光宝石的秘密》是由腾讯视频、原力动画和kidsland凯知乐联合出品的作品。讲述了11岁的普通女孩李小雨在故宫意外捡到一只神奇的宝石耳环，由此闯入了隐藏在故宫里的神兽世界，展开了一段不同寻常的奇幻冒险。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218150000 +0800" stop="20261218154000 +0800">
+    <title lang="zh">开心超人联盟之星之力</title>
+    <desc lang="zh">《开心超人联盟之星之力》由广东明星创意动画有限公司制作，已经在2020年2月全国国产电视动画片制作备案公示剧目公布，预计今年内上映。讲述了超人们在星际联盟的帮助下拯救伽罗的故事！</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218154000 +0800" stop="20261218160000 +0800">
+    <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
+    <desc lang="zh">暂无节目描述</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218160000 +0800" stop="20261218170000 +0800">
+    <title lang="zh">精灵梦叶罗丽</title>
+    <desc lang="zh">讲述的是有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。一个普通的孩子因为获得了具有魔法的夜萝莉娃娃而进入了梦幻世界的故事。有一个与人类世界平行的魔法世界，邪恶的女王统治着这里，她妄想占领人类世界，将人类变成奴隶。唯一阻挡她的就是保护人类的夜萝莉仙子们，她们化身娃娃悄悄地担任着守护者。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218170000 +0800" stop="20261218180000 +0800">
+    <title lang="zh">超级飞侠</title>
+    <desc lang="zh">《超级飞侠》是千骐动漫历经三年重金打造的一部全新学龄前3D动画作品，讲述了飞机机器人乐迪与一群称为超级飞侠的小伙伴环游世界，为小朋友递送包裹，并帮助他们解决困难的故事。作品最大的特点是每一集发生的城市都不同，用精美的画面展现了世界多元文化，例如名胜，建筑，语言，节日和美食等。故事传递着善良，勇敢 ，欢乐和友爱，让孩子跟随乐迪在每一次新的神奇之旅中，可以开阔眼界并认识到多彩绚丽的地球家园。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218180000 +0800" stop="20261218182500 +0800">
+    <title lang="zh">来玩吧</title>
+    <desc lang="zh">漫卡通新少儿栏目《来玩吧》</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218182500 +0800" stop="20261218190000 +0800">
+    <title lang="zh">动画梦工厂</title>
+    <desc lang="zh">暂无节目描述</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218190000 +0800" stop="20261218190500 +0800">
+    <title lang="zh">来玩吧</title>
+    <desc lang="zh">漫卡通新少儿栏目《来玩吧》</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218190500 +0800" stop="20261218193500 +0800">
+    <title lang="zh">小凉帽之白豚湾奇遇</title>
+    <desc lang="zh">小凉帽阿凉和阿妹来到了白豚湾小表哥家，这里有多姿多彩的海洋生物、美轮美奂的海底世界，还有传说中的海珠神女和神奇的海灵珠。这次冒险他们要面对海底的未知生物与窃取了海灵珠的黑商，当白豚湾遭遇大危机时，阿凉凭借着凉帽魔法，以及善良，智慧和勇气，和同伴们一起战胜了操控海底动物的黑商和海巫，度过了一个惊心动魄的假期。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218193500 +0800" stop="20261218200500 +0800">
+    <title lang="zh">海底小纵队</title>
+    <desc lang="zh">该片以海洋作为故事上演的舞台，讲述了八个居住在神秘基地——章鱼堡的可爱小动物，组成海底探险小队，不断解决海底事故、排除困扰的故事。动画以科学性、趣味性、教育性为主导，兼顾孩子的好奇心与求知欲，融合了动作、探险、海洋生物科学课程以及学龄前团队协作等内容，是一部海洋知识大百科。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218200500 +0800" stop="20261218210000 +0800">
+    <title lang="zh">喜羊羊与灰太狼之羊村守护者</title>
+    <desc lang="zh">在本部动画中，狼将军用功能强大的芯片提升众狼力量并攻破羊村铁门。羊村内神奇防护罩及时展开，众羊才幸免于难。为了彻底打退强大的狼族进攻，慢羊羊和刀羊带同众小羊出发寻找神奇防护罩的制作者-----羊族前辈羊果果。而一心想立功的灰太狼则意外被狼将军的芯片变成一只可爱的宠物狗，为了恢复原状，灰太狼只好答应狼将军的要求，以小狗身份打入小羊内部做卧底，配合其他狼捉羊，从此开始了一段狼羊之间惊险刺激的爆笑之旅。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218210000 +0800" stop="20261218214000 +0800">
+    <title lang="zh">开心超人联盟之星之力</title>
+    <desc lang="zh">《开心超人联盟之星之力》由广东明星创意动画有限公司制作，已经在2020年2月全国国产电视动画片制作备案公示剧目公布，预计今年内上映。讲述了超人们在星际联盟的帮助下拯救伽罗的故事！</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218214000 +0800" stop="20261218220000 +0800">
+    <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
+    <desc lang="zh">暂无节目描述</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218220000 +0800" stop="20261218230000 +0800">
+    <title lang="zh">超级飞侠</title>
+    <desc lang="zh">《超级飞侠》是千骐动漫历经三年重金打造的一部全新学龄前3D动画作品，讲述了飞机机器人乐迪与一群称为超级飞侠的小伙伴环游世界，为小朋友递送包裹，并帮助他们解决困难的故事。作品最大的特点是每一集发生的城市都不同，用精美的画面展现了世界多元文化，例如名胜，建筑，语言，节日和美食等。故事传递着善良，勇敢 ，欢乐和友爱，让孩子跟随乐迪在每一次新的神奇之旅中，可以开阔眼界并认识到多彩绚丽的地球家园。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218230000 +0800" stop="20261218233000 +0800">
+    <title lang="zh">小凉帽之白豚湾奇遇</title>
+    <desc lang="zh">小凉帽阿凉和阿妹来到了白豚湾小表哥家，这里有多姿多彩的海洋生物、美轮美奂的海底世界，还有传说中的海珠神女和神奇的海灵珠。这次冒险他们要面对海底的未知生物与窃取了海灵珠的黑商，当白豚湾遭遇大危机时，阿凉凭借着凉帽魔法，以及善良，智慧和勇气，和同伴们一起战胜了操控海底动物的黑商和海巫，度过了一个惊心动魄的假期。</desc>
+  </programme>
+  <programme channel="优漫卡通" start="20261218233000 +0800" stop="20261219000000 +0800">
     <title lang="zh">海底小纵队</title>
     <desc lang="zh">该片以海洋作为故事上演的舞台，讲述了八个居住在神秘基地——章鱼堡的可爱小动物，组成海底探险小队，不断解决海底事故、排除困扰的故事。动画以科学性、趣味性、教育性为主导，兼顾孩子的好奇心与求知欲，融合了动作、探险、海洋生物科学课程以及学龄前团队协作等内容，是一部海洋知识大百科。</desc>
   </programme>
@@ -21027,10 +21147,6 @@
   <programme channel="南方卫视" start="20261218200000 +0800" stop="20261218210000 +0800">
     <title lang="zh">湾区最新闻</title>
   </programme>
-  <programme channel="卡酷动画" start="20261218000000 +0800" stop="20261218000600 +0800">
-    <title lang="zh">黑猫警长2026版(3)</title>
-    <desc lang="zh">暂无节目描述</desc>
-  </programme>
   <programme channel="卡酷动画" start="20261218000600 +0800" stop="20261218002600 +0800">
     <title lang="zh">音乐公主爱美莉3(8)</title>
     <desc lang="zh">《音乐公主爱美莉》从儿童的社会情感发展特点出发，讲述了来自音乐王国的公主爱美莉，在神奇的乐园岛上，与其他六位性格各异的公主一起快乐成长的故事。每集故事中，公主们都会举办不同的主题聚会，但筹备过程总会出现一些小问题，7位小公主通过神奇的音乐力量克服重重难关，建立深厚的友谊。每集一首原创歌曲，通过优美的歌舞帮助大家唱出自己的心声，学会如何相处。</desc>
@@ -22854,8 +22970,8 @@
   <programme channel="古装剧场" start="20261216233909 +0800" stop="20261216235959 +0800">
     <title lang="zh">斗破苍穹</title>
   </programme>
-  <programme channel="古装剧场" start="20261218055151 +0800" stop="20261218062150 +0800">
-    <title lang="zh">珍膳私享特膳粉第十期</title>
+  <programme channel="古装剧场" start="20261218062150 +0800" stop="20261218070805 +0800">
+    <title lang="zh">24_传闻中的陈芊芊</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//guzhuangjc17tvlbpdt01.jpg" />
   </programme>
   <programme channel="吉林卫视" start="20261214000000 +0800" stop="20261214002736 +0800">
@@ -23234,8 +23350,8 @@
     <title lang="zh">暂无节目信息</title>
     <desc lang="zh">112114、电视猫及移动官方均未提供该频道当天节目</desc>
   </programme>
-  <programme channel="咪咕冬奥-雪上" start="20261218053800 +0800" stop="20261218062200 +0800">
-    <title lang="zh">我的金山银山第31集：汤亮力保老火</title>
+  <programme channel="咪咕冬奥-雪上" start="20261218062200 +0800" stop="20261218070700 +0800">
+    <title lang="zh">我的金山银山第32集：汤亮偶遇林莹</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-migudongao5/DALBHBT0117.png" />
   </programme>
   <programme channel="咪咕精彩足球" start="20261218061000 +0800" stop="20261218075000 +0800">
@@ -24589,10 +24705,6 @@
   </programme>
   <programme channel="嘉佳卡通" start="20261216234600 +0800" stop="20261216235959 +0800">
     <title lang="zh">喜羊羊狂野新宇宙(55)</title>
-  </programme>
-  <programme channel="嘉佳卡通" start="20261218000000 +0800" stop="20261218000400 +0800">
-    <title lang="zh">好物请就位</title>
-    <desc lang="zh">‌《好物请就位》是广东少儿频道推出的官方严选栏目‌，主要帮家长和孩子挑选经过广电认证的安心好物。</desc>
   </programme>
   <programme channel="嘉佳卡通" start="20261218000400 +0800" stop="20261218011000 +0800">
     <title lang="zh">动画片</title>
@@ -31645,8 +31757,8 @@
     <title lang="zh">电视节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="新动漫" start="20261218055700 +0800" stop="20261218062500 +0800">
-    <title lang="zh">小顽皮</title>
+  <programme channel="新动漫" start="20261218062500 +0800" stop="20261218070200 +0800">
+    <title lang="zh">超能小精灵</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="新疆卫视" start="20261214000000 +0800" stop="20261214001600 +0800">
@@ -36931,8 +37043,8 @@
     <title lang="zh">珍膳私享特膳粉第十期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//HD-1500k-720P-cmlapo17cjlbpdt5.jpg" />
   </programme>
-  <programme channel="炫动卡通" start="20261218061400 +0800" stop="20261218062000 +0800">
-    <title lang="zh">星星班长之冒险空间19</title>
+  <programme channel="炫动卡通" start="20261218062000 +0800" stop="20261218062700 +0800">
+    <title lang="zh">星星班长之冒险空间20</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xuandongkaton/xuandongkaton.jpg" />
   </programme>
   <programme channel="炫舞未来" start="20261214000000 +0800" stop="20261214005850 +0800">
@@ -39769,12 +39881,12 @@
     <title lang="zh">珍膳私享特膳粉第十期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//jdaju170304jpdjkdpdt.jpg" />
   </programme>
-  <programme channel="精品纪录" start="20261218052854 +0800" stop="20261218061512 +0800">
-    <title lang="zh">11_大刀向鬼子们的头上砍去（4K至臻）</title>
+  <programme channel="精品纪录" start="20261218061512 +0800" stop="20261218064511 +0800">
+    <title lang="zh">珍膳私享特膳粉第十期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jingpinjl/19NCJQTJWT16.jpg" />
   </programme>
-  <programme channel="精品综合" start="20261218052814 +0800" stop="20261218061451 +0800">
-    <title lang="zh">31_柳舟记</title>
+  <programme channel="精品综合" start="20261218061451 +0800" stop="20261218064450 +0800">
+    <title lang="zh">珍膳私享特膳粉第十期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/mingxingdp/191206jpzhpdt.jpg" />
   </programme>
   <programme channel="精品萌宠" start="20261214000000 +0800" stop="20261214001549 +0800">
@@ -42425,8 +42537,8 @@
   <programme channel="重庆卫视" start="20261218233200 +0800" stop="20261218235900 +0800">
     <title lang="zh">剧场</title>
   </programme>
-  <programme channel="金牌综艺" start="20261218053027 +0800" stop="20261218061505 +0800">
-    <title lang="zh">11_血刃</title>
+  <programme channel="金牌综艺" start="20261218061505 +0800" stop="20261218064504 +0800">
+    <title lang="zh">珍膳私享特膳粉第十期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/saishijx/19NCJQTJWT20.jpg" />
   </programme>
   <programme channel="金鹰卡通" start="20261214000000 +0800" stop="20261214001000 +0800">
@@ -44451,10 +44563,6 @@
   </programme>
   <programme channel="金鹰纪实" start="20261216234500 +0800" stop="20261216235959 +0800">
     <title lang="zh">新闻大求真</title>
-  </programme>
-  <programme channel="金鹰纪实" start="20261218000000 +0800" stop="20261218003800 +0800">
-    <title lang="zh">看世界</title>
-    <desc lang="zh">栏目宣传词：关注国际风云变幻，浏览世界风情，领略人间真情，站在《看世界》，世界与您零距离。《看世界》是一档简明与厚重、硬性与软性相结合的综合性国际新闻。</desc>
   </programme>
   <programme channel="金鹰纪实" start="20261218003800 +0800" stop="20261218011000 +0800">
     <title lang="zh">新闻大求真</title>
