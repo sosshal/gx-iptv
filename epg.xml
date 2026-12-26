@@ -16737,8 +16737,8 @@
   <programme channel="兵团卫视" start="20261226235100 +0800" stop="20261226235900 +0800">
     <title lang="zh">电影</title>
   </programme>
-  <programme channel="兵团卫视(标清)" start="20261226095000 +0800" stop="20261226101700 +0800">
-    <title lang="zh">生活服务</title>
+  <programme channel="兵团卫视(标清)" start="20261226101700 +0800" stop="20261226105900 +0800">
+    <title lang="zh">休闲剧场:外交风云30</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="内蒙古卫视" start="20261222000000 +0800" stop="20261222000900 +0800">
@@ -23491,6 +23491,9 @@
   <programme channel="咪咕综合体育" start="20261226082500 +0800" stop="20261226100500 +0800">
     <title lang="zh">当燃CBA-26/27赛季常规赛第9轮 北京控股-北京首钢</title>
   </programme>
+  <programme channel="咪咕综合体育" start="20261226100500 +0800" stop="20261226101000 +0800">
+    <title lang="zh">频道宣传</title>
+  </programme>
   <programme channel="哒啵电竞" start="20261222000000 +0800" stop="20261222000303 +0800">
     <title lang="zh">精彩呈现</title>
   </programme>
@@ -27868,8 +27871,8 @@
     <title lang="zh">05_芬芳喜事</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jiatingjc/19NCJQTJWT04.jpg" />
   </programme>
-  <programme channel="家有购物" start="20261226095000 +0800" stop="20261226101000 +0800">
-    <title lang="zh">购物栏目</title>
+  <programme channel="家有购物" start="20261226101000 +0800" stop="20261226103100 +0800">
+    <title lang="zh">购物节目</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="山东卫视" start="20261222000000 +0800" stop="20261222013000 +0800">
@@ -41099,8 +41102,8 @@
     <title lang="zh">27_二毛驴传奇</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jingpinjl/19NCJQTJWT16.jpg" />
   </programme>
-  <programme channel="精品综合" start="20261226092240 +0800" stop="20261226100755 +0800">
-    <title lang="zh">31_榜上佳婿</title>
+  <programme channel="精品综合" start="20261226100755 +0800" stop="20261226103958 +0800">
+    <title lang="zh">珍膳私享特膳粉12期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/mingxingdp/191206jpzhpdt.jpg" />
   </programme>
   <programme channel="精品萌宠" start="20261222000000 +0800" stop="20261222002251 +0800">
@@ -42741,8 +42744,8 @@
   <programme channel="贵州卫视" start="20261226235200 +0800" stop="20261226235900 +0800">
     <title lang="zh">来宵夜吧</title>
   </programme>
-  <programme channel="贵港公共频道" start="20261226092000 +0800" stop="20261226101000 +0800">
-    <title lang="zh">养生一点通</title>
+  <programme channel="贵港公共频道" start="20261226101000 +0800" stop="20261226110000 +0800">
+    <title lang="zh">都市情缘</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="贵港新闻综合" start="20261226094000 +0800" stop="20261226102500 +0800">
