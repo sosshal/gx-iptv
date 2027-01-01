@@ -15447,8 +15447,8 @@
   <programme channel="中国天气" start="20270102235600 +0800" stop="20270102235900 +0800">
     <title lang="zh">国内三天城市预报</title>
   </programme>
-  <programme channel="中国教育-1" start="20270102060800 +0800" stop="20270102063800 +0800">
-    <title lang="zh">清晨剧场:绞杀1943-39</title>
+  <programme channel="中国教育-1" start="20270102063800 +0800" stop="20270102070000 +0800">
+    <title lang="zh">生活服务</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jiaoyutv/jiaoyutv.jpg" />
   </programme>
   <programme channel="中国教育2台" start="20270102000000 +0800" stop="20270102033000 +0800">
@@ -15724,12 +15724,12 @@
   <programme channel="中国教育4台" start="20270102235000 +0800" stop="20270102235900 +0800">
     <title lang="zh">天涯共此诗(12):早发白帝城</title>
   </programme>
-  <programme channel="中国教育台1" start="20270102060800 +0800" stop="20270102063800 +0800">
-    <title lang="zh">清晨剧场:绞杀1943-39</title>
+  <programme channel="中国教育台1" start="20270102063800 +0800" stop="20270102070000 +0800">
+    <title lang="zh">生活服务</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国教育台2" start="20270102060100 +0800" stop="20270102063500 +0800">
-    <title lang="zh">发现中国-记住乡愁第四季46</title>
+  <programme channel="中国教育台2" start="20270102063500 +0800" stop="20270102065600 +0800">
+    <title lang="zh">课本中的古诗文·爱国篇</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="中国教育台4" start="20270102062000 +0800" stop="20270102064700 +0800">
@@ -26538,8 +26538,8 @@
   <programme channel="天津卫视" start="20270102233000 +0800" stop="20270102235900 +0800">
     <title lang="zh">六姊妹(31)</title>
   </programme>
-  <programme channel="央视" start="20270102062900 +0800" stop="20270102063900 +0800">
-    <title lang="zh">中华古树:蕉城杉木王</title>
+  <programme channel="央视" start="20270102063900 +0800" stop="20270102070900 +0800">
+    <title lang="zh">考古公开课</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="宁夏卫视" start="20261229000000 +0800" stop="20261229004000 +0800">
@@ -38163,8 +38163,8 @@
     <title lang="zh">29_青山不墨</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//HD-1500k-720P-cmlapo17cjlbpdt5.jpg" />
   </programme>
-  <programme channel="炫动卡通" start="20270102063300 +0800" stop="20270102064000 +0800">
-    <title lang="zh">星星班长之冒险空间10</title>
+  <programme channel="炫动卡通" start="20270102064000 +0800" stop="20270102064600 +0800">
+    <title lang="zh">星星班长之冒险空间11</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/xuandongkaton/xuandongkaton.jpg" />
   </programme>
   <programme channel="炫舞未来" start="20261229000000 +0800" stop="20261229003832 +0800">
@@ -42289,8 +42289,8 @@
   <programme channel="西藏卫视" start="20270102232500 +0800" stop="20270102235900 +0800">
     <title lang="zh">跨过鸭绿江</title>
   </programme>
-  <programme channel="西藏卫视藏语频道" start="20270102055809 +0800" stop="20270102064309 +0800">
-    <title lang="zh">大浦东</title>
+  <programme channel="西藏卫视藏语频道" start="20270102064309 +0800" stop="20270102064342 +0800">
+    <title lang="zh">宣传片</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/zangyustv/xzwszypdhbpdt.jpg" />
   </programme>
   <programme channel="贵州卫视" start="20261229000000 +0800" stop="20261229002500 +0800">
