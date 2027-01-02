@@ -15363,8 +15363,8 @@
   <programme channel="中国天气" start="20270102235600 +0800" stop="20270102235900 +0800">
     <title lang="zh">国内三天城市预报</title>
   </programme>
-  <programme channel="中国教育-1" start="20270102093000 +0800" stop="20270102102000 +0800">
-    <title lang="zh">阳光剧场:东北剿匪记15</title>
+  <programme channel="中国教育-1" start="20270102102000 +0800" stop="20270102111000 +0800">
+    <title lang="zh">阳光剧场:东北剿匪记16</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/jiaoyutv/jiaoyutv.jpg" />
   </programme>
   <programme channel="中国教育2台" start="20270102000000 +0800" stop="20270102033000 +0800">
@@ -15640,16 +15640,16 @@
   <programme channel="中国教育4台" start="20270102235000 +0800" stop="20270102235900 +0800">
     <title lang="zh">天涯共此诗(12):早发白帝城</title>
   </programme>
-  <programme channel="中国教育台1" start="20270102093000 +0800" stop="20270102102000 +0800">
-    <title lang="zh">阳光剧场:东北剿匪记15</title>
+  <programme channel="中国教育台1" start="20270102102000 +0800" stop="20270102111000 +0800">
+    <title lang="zh">阳光剧场:东北剿匪记16</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="中国教育台2" start="20270102100000 +0800" stop="20270102103000 +0800">
     <title lang="zh">校园歌曲工作坊</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="中国教育台4" start="20270102100000 +0800" stop="20270102102000 +0800">
-    <title lang="zh">医说</title>
+  <programme channel="中国教育台4" start="20270102102000 +0800" stop="20270102104000 +0800">
+    <title lang="zh">生活服务</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="乘风2026" start="20270102100000 +0800" stop="20270102120000 +0800">
@@ -16979,8 +16979,8 @@
   <programme channel="兵团卫视" start="20270102231500 +0800" stop="20270102235900 +0800">
     <title lang="zh">博物馆之夜(14)</title>
   </programme>
-  <programme channel="兵团卫视(标清)" start="20270102095000 +0800" stop="20270102101800 +0800">
-    <title lang="zh">生活服务</title>
+  <programme channel="兵团卫视(标清)" start="20270102101800 +0800" stop="20270102105900 +0800">
+    <title lang="zh">休闲剧场:井冈山11</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="内蒙古卫视" start="20261229000000 +0800" stop="20261229001100 +0800">
@@ -18268,8 +18268,8 @@
   <programme channel="军旅剧场" start="20261231235157 +0800" stop="20261231235959 +0800">
     <title lang="zh">大漠苍狼(25)</title>
   </programme>
-  <programme channel="军旅剧场" start="20270102093729 +0800" stop="20270102101901 +0800">
-    <title lang="zh">19_叛逆者</title>
+  <programme channel="军旅剧场" start="20270102101901 +0800" stop="20270102105220 +0800">
+    <title lang="zh">珍膳私享特膳粉14期</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV//junlvjc17tvlbpdt08.jpg" />
   </programme>
   <programme channel="农业致富" start="20261229000000 +0800" stop="20261229000141 +0800">
@@ -23718,8 +23718,8 @@
     <title lang="zh">暂无节目信息</title>
     <desc lang="zh">112114、电视猫及移动官方均未提供该频道当天节目</desc>
   </programme>
-  <programme channel="咪咕冬奥-雪上" start="20270102094800 +0800" stop="20270102102400 +0800">
-    <title lang="zh">乡村爱情第九季第03集</title>
+  <programme channel="咪咕冬奥-雪上" start="20270102102400 +0800" stop="20270102111000 +0800">
+    <title lang="zh">乡村爱情第九季第04集</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-8000k-1080P-migudongao5/DALBHBT0117.png" />
   </programme>
   <programme channel="咪咕精彩足球" start="20270102095500 +0800" stop="20270102103000 +0800">
@@ -33328,8 +33328,8 @@
   <programme channel="柳州新闻综合" start="20270102225500 +0800" stop="20270102235900 +0800">
     <title lang="zh">新播报</title>
   </programme>
-  <programme channel="柳州新闻综合频道" start="20270102093800 +0800" stop="20270102102500 +0800">
-    <title lang="zh">柳州新闻</title>
+  <programme channel="柳州新闻综合频道" start="20270102102500 +0800" stop="20270102105200 +0800">
+    <title lang="zh">惠生活</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="柳州科教" start="20270102085900 +0800" stop="20270102103900 +0800">
@@ -33348,8 +33348,8 @@
     <title lang="zh">白天剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="桂林科教旅游" start="20270102093700 +0800" stop="20270102102400 +0800">
-    <title lang="zh">民生说法</title>
+  <programme channel="桂林科教旅游" start="20270102102400 +0800" stop="20270102110000 +0800">
+    <title lang="zh">健康生活</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="梧州公共影视" start="20270102094100 +0800" stop="20270102113500 +0800">
@@ -33360,9 +33360,9 @@
     <title lang="zh">白天剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="梧州教育生活" start="20270102000000 +0800" stop="20270103000000 +0800">
-    <title lang="zh">暂无节目信息</title>
-    <desc lang="zh">112114、电视猫及移动官方均未提供该频道当天节目</desc>
+  <programme channel="梧州教育生活" start="20270102101900 +0800" stop="20270102112800 +0800">
+    <title lang="zh">盛世收藏</title>
+    <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
   <programme channel="梧州新闻综合" start="20270102094800 +0800" stop="20270102103600 +0800">
     <title lang="zh">上午剧场</title>
@@ -38920,8 +38920,8 @@
   <programme channel="炫舞未来" start="20261231224801 +0800" stop="20261231235959 +0800">
     <title lang="zh">年龄只是数字最酷的人生从不被岁月定义（20260824）</title>
   </programme>
-  <programme channel="炫舞未来" start="20270102100249 +0800" stop="20270102101556 +0800">
-    <title lang="zh">广场舞《相思草》-乌兰图雅、王广成</title>
+  <programme channel="炫舞未来" start="20270102101556 +0800" stop="20270102110455 +0800">
+    <title lang="zh">生活服务</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/HD-4000k-1080P-xwwl/xwwlhbpdt.jpg" />
   </programme>
   <programme channel="热播精选" start="20261229000000 +0800" stop="20261229001103 +0800">
@@ -42460,8 +42460,8 @@
   <programme channel="西藏卫视" start="20270102232500 +0800" stop="20270102235900 +0800">
     <title lang="zh">跨过鸭绿江</title>
   </programme>
-  <programme channel="西藏卫视藏语频道" start="20270102100000 +0800" stop="20270102102500 +0800">
-    <title lang="zh">西藏新闻联播</title>
+  <programme channel="西藏卫视藏语频道" start="20270102102500 +0800" stop="20270102103154 +0800">
+    <title lang="zh">宣传片</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/ysten/TV/zangyustv/xzwszypdhbpdt.jpg" />
   </programme>
   <programme channel="贵州卫视" start="20261229000000 +0800" stop="20261229002500 +0800">
@@ -43041,7 +43041,7 @@
     <title lang="zh">都市情缘</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="贵港新闻综合" start="20270102094000 +0800" stop="20270102102500 +0800">
+  <programme channel="贵港新闻综合" start="20270102102500 +0800" stop="20270102110900 +0800">
     <title lang="zh">上午剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
@@ -46406,7 +46406,7 @@
     <title lang="zh">新闻9点半(重播)</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
-  <programme channel="防城港公共频道" start="20270102090800 +0800" stop="20270102101900 +0800">
+  <programme channel="防城港公共频道" start="20270102101900 +0800" stop="20270102114700 +0800">
     <title lang="zh">上午剧场</title>
     <icon src="http://images.center.bcs.ottcn.com:8080/images/ysten/images/lanmudianbo/XW/ZIXUN/MRTT.jpg" />
   </programme>
